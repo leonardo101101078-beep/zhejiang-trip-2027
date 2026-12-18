@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>2027 春节浙江自驾 · 三条路线</title>
+<meta name="claude:search" content="A Simplified Chinese road-trip guide for a Lunar New Year drive through Zhejiang, comparing three week-long loops from Hangzhou through ancient villages, caves, mountains and a walled city. Readers switch between an overview with a comparison table and three route tabs with day-by-day steps, a schematic route map, and attraction cards marking crowd levels and notes for elderly travellers and children. Styled with dark green and warm gold over landscape photos; also called a travel itinerary or 自驾攻略.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 換目的地時，先改第一段 :root 的配色，主色要帶目的地特色 */
+:root{--cream:#F3F1EA;--paper:#FFFDF8;--ink:#1F2D29;--mute:#56645E;--line:#D6DACF;--brick:#2C5A4E;--brick-d:#1B3A32;--gold:#C98A3A;--green:#2E6B55;--teal:#1F6C74;--plum:#6B3F6E;--nav:230px}
+*{box-sizing:border-box}
+html{font-size:112.5%;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Noto Sans SC','PingFang SC',sans-serif;line-height:1.75}
+a{color:var(--brick);text-underline-offset:2px}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:30}
+#side{position:fixed;inset:0 auto 0 0;width:var(--nav);background:var(--brick-d);color:#fff;padding:28px 0;overflow-y:auto;z-index:20}
+#side .brand{font-family:'Noto Serif SC',serif;font-weight:700;font-size:1.15rem;padding:0 22px 18px;line-height:1.35}
+#side .brand small{display:block;font:400 .72rem 'Noto Sans SC',sans-serif;opacity:.75;margin-top:6px}
+#side a{display:block;color:#F5E6D3;text-decoration:none;padding:10px 22px;border-left:3px solid transparent;font-size:.9rem}
+#side a.on,#side a:hover{background:rgba(255,255,255,.09);border-left-color:var(--gold);color:#fff}
+main{margin-left:var(--nav);min-width:0}
+.hero{background:var(--brick);color:#fff;padding:64px 48px 52px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,var(--gold) 0 26px,var(--brick-d) 26px 34px)}
+.hero .eyebrow{letter-spacing:.14em;font-size:.78rem;opacity:.85}
+.hero h1{font-family:'Noto Serif SC',serif;font-size:2.5rem;line-height:1.25;margin:10px 0 18px}
+.hero dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;max-width:44rem;font-size:.95rem}
+.hero dt{opacity:.75}
+.hero dd{margin:0}
+.wrap{max-width:60rem;margin:0 auto;padding:32px 48px 64px}
+.alert{background:#F6E9D4;border:1px solid var(--gold);border-radius:10px;padding:16px 20px;margin-bottom:12px}
+.alert p{margin:0}
+.legend{color:var(--mute);font-size:.85rem;margin:0 0 30px}
+.sec-t{font-family:'Noto Serif SC',serif;font-size:1.5rem;margin:0 0 14px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:44px}
+.day{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--brick);border-radius:8px;padding:14px 16px}
+.day h3{font-family:'Noto Serif SC',serif;font-size:1rem;margin:0 0 6px;color:var(--brick)}
+.day p{margin:0;font-size:.92rem}
+.city{--c:var(--brick);margin-bottom:52px;scroll-margin-top:16px}
+.city-h{border-left:6px solid var(--c);padding:2px 0 2px 16px;margin-bottom:18px}
+.city h2{font-family:'Noto Serif SC',serif;font-size:1.9rem;line-height:1.3;margin:0;color:var(--c)}
+.foreign{color:var(--mute);font-size:.88rem}
+.ref-note{display:inline-block;margin-top:8px;background:var(--c);color:#fff;border-radius:4px;padding:2px 10px;font-size:.8rem}
+h3{font-family:'Noto Serif SC',serif;font-size:1.18rem;margin:30px 0 8px}
+.city>h3:first-of-type{margin-top:0}
+h4{margin:18px 0 4px;font-size:.95rem}
+ul,ol{padding-left:1.2em;margin:8px 0}
+#encore{scroll-margin-top:52px}
+li{margin:6px 0}
+.tag{display:inline-block;font-size:.72rem;border-radius:4px;padding:0 7px;margin-bottom:3px}
+.must{background:#F4DCD3;color:var(--brick-d)}
+.opt{background:#DCEBE3;color:#1F5240}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px;margin:14px 0 8px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.thumb{aspect-ratio:16/10;background:#E9DFCE;overflow:hidden}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.c-body{padding:12px 14px 12px;display:flex;flex-direction:column;flex:1;font-size:.88rem;line-height:1.6}
+.c-body h4{margin:0 0 4px;font-size:1rem;font-weight:500;line-height:1.4}
+.c-body h4 strong{display:block;font-family:'Noto Serif SC',serif;font-size:1.05rem}
+.c-body p{margin:0 0 6px}
+.meta .lb{display:block;color:var(--mute);font-size:.72rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chip{font-size:.74rem;text-decoration:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:2px 10px;background:#fff;white-space:nowrap}
+.chip:hover{border-color:var(--c);color:var(--c)}
+.chip.map{border-color:var(--c);color:#fff;background:var(--c)}
+.chip.map:hover{color:#fff;opacity:.88}
+.credit{margin:8px 0 0!important;color:var(--mute);font-size:.68rem}
+.credit a{color:inherit}
+.tag{align-self:flex-start;font-size:.72rem;border-radius:4px;padding:0 7px;margin-bottom:6px}
+.must{background:#F4DCD3;color:var(--brick-d)}
+.opt{background:#DCEBE3;color:#1F5240}
+.warn{font-style:normal}
+details{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 18px}
+summary{cursor:pointer;font-weight:700}
+details ul{font-size:.85rem}
+details a{overflow-wrap:anywhere}
+footer{color:var(--mute);font-size:.8rem;margin-top:24px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (max-width:860px){
+#side{position:sticky;inset:0 0 auto 0;top:0;width:100%;display:flex;gap:2px;overflow-x:auto;padding:4px 6px;white-space:nowrap}
+#side .brand{display:none}
+#side a{border-left:0;border-bottom:3px solid transparent;padding:8px 9px;font-size:.78rem;flex:0 0 auto}
+#side a.on,#side a:hover{border-bottom-color:var(--gold)}
+main{margin-left:0}
+.hero{padding:40px 16px 36px}
+.hero h1{font-size:1.9rem}
+.wrap{padding:22px 16px 48px}
+.days{grid-template-columns:1fr}
+.city{scroll-margin-top:52px}
+.city h2{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+}
+:root{--c1:#B23A22;--c2:#008FA6;--c3:#C9963F;--c4:#8E48A8;--c5:#9A8C7C;--c6:#CFC4B2}
+.s1{background:var(--c1)}
+.s2{background:var(--c2)}
+.s3{background:var(--c3)}
+.s4{background:var(--c4)}
+.s5{background:var(--c5)}
+.s6{background:var(--c6)}
+[data-view][hidden],.sub[hidden]{display:none}
+.r-hero{position:relative;background:var(--brick-d);color:#fff;min-height:400px;display:flex;align-items:flex-end;overflow:hidden}
+.r-hero-img{position:absolute;inset:0}
+.r-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.r-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,14,10,.2),rgba(40,14,10,.86))}
+.r-hero-t{position:relative;padding:48px;max-width:50rem}
+.r-hero h1{font-family:'Noto Serif SC',serif;font-size:2.7rem;margin:8px 0 10px;line-height:1.2}
+.r-hero p{margin:0 0 10px;font-size:1.05rem}
+.r-cr{display:block;color:var(--mute);font-size:.68rem;margin-top:3px}
+.r-cr a{color:inherit}
+.r-cr-h{color:#F0E3D6}
+.r-cr-h .r-cr{display:inline;color:inherit}
+.r-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0 0 30px}
+.r-stats-3{grid-template-columns:repeat(3,1fr);margin:12px 0 18px}
+.r-stats>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+.r-stats b{display:block;font-family:'Noto Serif SC',serif;font-size:1.28rem;color:var(--brick);line-height:1.3}
+.r-stats span{font-size:.76rem;color:var(--mute);line-height:1.4;display:block;margin-top:3px}
+.r-key{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:8px;padding:18px 22px;margin-bottom:12px}
+.r-key h2{margin-bottom:4px}
+.r-sec{margin-bottom:52px;scroll-margin-top:16px;min-width:0}
+.r-sec>h2{font-family:'Noto Serif SC',serif;font-size:1.8rem;line-height:1.3;color:var(--brick);border-left:6px solid var(--brick);padding-left:14px;margin:0 0 16px}
+.r-sec h3{margin-top:32px}
+.r-sec blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--gold);background:var(--paper);font-family:'Noto Serif SC',serif;font-size:.95rem}
+.r-split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start;margin:12px 0}
+.r-split>.r-fig:first-child{order:0}
+.r-split:has(>.r-fig:first-child){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.r-split h3{margin-top:0}
+.r-fig{margin:0;min-width:0}
+.r-frame{background:#E9DFCE;border-radius:8px;overflow:hidden}
+.r-frame img{display:block;width:100%;height:auto}
+.r-fig.r-noimg .r-frame{display:none}
+.r-fig figcaption{font-size:.8rem;color:var(--mute);line-height:1.5;margin-top:6px}
+.r-tall .r-frame img{max-height:420px;object-fit:cover}
+.r-wide{margin:10px 0 20px}
+.r-diagram{margin:14px 0}
+.r-diagram svg{display:block;width:100%;height:auto;border-radius:8px;background:var(--paper)}
+.r-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0}
+.r-gal-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.r-gal .r-frame{aspect-ratio:4/3}
+.r-gal .r-frame img{height:100%;object-fit:cover}
+.r-tl{list-style:none;margin:12px 0;padding:0;position:relative}
+.r-tl::before{content:"";position:absolute;left:62px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.r-tl li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;margin:0;padding:6px 0;position:relative}
+.r-tl li::after{content:"";position:absolute;left:57px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--mute)}
+.r-tl li.k::after{background:var(--gold);border-color:var(--gold)}
+.r-tl li.x::after{background:var(--c1);border-color:var(--c1)}
+.r-y{font-family:'Noto Serif SC',serif;font-weight:700;font-size:.84rem;color:var(--brick);text-align:right;padding-right:16px;line-height:1.5}
+.r-tl strong{font-weight:500;display:block;line-height:1.5}
+.r-tl p{margin:0;font-size:.86rem;color:var(--mute);line-height:1.55}
+.r-fold{margin:12px 0}
+.r-fold>summary{font-size:.88rem;color:var(--brick)}
+.r-fold-b{font-size:.88rem;padding-top:6px;min-width:0}
+.r-fold-b h4,.r-fold-b h5{margin:16px 0 4px}
+.r-num{list-style:none;padding:0}
+.r-tbl{overflow-x:auto;margin:10px 0;-webkit-overflow-scrolling:touch}
+.r-tbl table{border-collapse:collapse;width:100%;font-size:.82rem;line-height:1.5;background:var(--paper)}
+.r-tbl th{background:#EFE5D3;text-align:left;white-space:nowrap}
+.r-tbl th,.r-tbl td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;min-width:64px}
+.r-claims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.r-claims>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px}
+.r-claims b{font-family:'Noto Serif SC',serif;font-size:1.5rem;display:block;color:var(--brick)}
+.r-claims p{margin:8px 0 0;font-size:.86rem;line-height:1.6}
+.r-v{display:inline-block;font-size:.72rem;border-radius:4px;padding:1px 8px;font-weight:500}
+.r-v.good{background:#DCEBE3;color:#1F5240}
+.r-v.mid{background:#F6E9D4;color:#6B4A10}
+.r-v.bad{background:#F4DCD3;color:var(--brick-d)}
+.r-take{background:#F6E9D4;border:1px solid var(--gold);border-radius:8px;padding:12px 16px;margin:12px 0}
+.r-note{font-size:.82rem;color:var(--mute);line-height:1.6;margin:8px 0 14px}
+.r-sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin:12px 0}
+.r-site{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.r-thumb{aspect-ratio:16/10;background:#E9DFCE}
+.r-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.r-thumb.r-noimg{display:none}
+.r-site-b{padding:12px 14px}
+.r-site h4{margin:6px 0 2px;font-family:'Noto Serif SC',serif;font-size:1.02rem}
+.r-site p{margin:0;font-size:.85rem;line-height:1.6}
+.r-vs{display:grid;gap:12px}
+.r-vs>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.88rem}
+.r-vs b{font-size:.74rem;color:var(--mute);font-weight:500}
+.r-vs b.t{color:var(--brick)}
+.r-vs p{margin:0 0 6px;line-height:1.55}
+.r-hb{display:grid;gap:7px;margin:10px 0}
+.r-hb-r{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;font-size:.84rem}
+.r-hb-r>div{display:flex;align-items:center;gap:8px}
+.r-hb-r i{display:block;height:14px;border-radius:0 4px 4px 0;min-width:3px}
+.r-hb-r b{font-weight:500;white-space:nowrap}
+.r-leg{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:.78rem;margin:6px 0}
+.r-leg span{display:inline-flex;align-items:center;gap:5px}
+.r-leg i{width:10px;height:10px;border-radius:2px;flex:none}
+.r-leg b{font-weight:500}
+.r-seg{margin:12px 0}
+.r-seg-t{font-size:.84rem;font-weight:500;margin-bottom:4px}
+.r-seg-b{display:flex;gap:2px;height:30px}
+.r-seg-b span{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.74rem;min-width:2px;overflow:hidden;white-space:nowrap}
+.r-seg-b .s3,.r-seg-b .s6{color:#33241C}
+.r-seg-b span:first-child{border-radius:4px 0 0 4px}
+.r-seg-b span:last-child{border-radius:0 4px 4px 0}
+.r-pol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.r-pol h4{margin:0 0 8px}
+#r-tip{position:fixed;z-index:40;pointer-events:none;background:#33241C;color:#fff;font-size:.78rem;padding:4px 9px;border-radius:5px;max-width:240px;display:none}
+@media (max-width:860px){
+#side{display:block;padding:6px 8px 0;overflow:visible}
+[data-view] [id]{scroll-margin-top:98px!important}
+.r-hero{min-height:320px}
+.r-hero-t{padding:28px 16px}
+.r-hero h1{font-size:2rem}
+.r-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.r-stats-3{grid-template-columns:minmax(0,1fr)}
+.r-stats>div:last-child:nth-child(odd){grid-column:1/-1}
+.r-split,.r-split:has(>.r-fig:first-child),.r-claims,.r-pol{grid-template-columns:minmax(0,1fr)}
+.r-gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.r-gal-2{grid-template-columns:minmax(0,1fr)}
+.r-sec>h2{font-size:1.5rem}
+}
+.r-split.n-devs,.r-split.n-devs:has(>.r-fig:first-child){grid-template-columns:minmax(0,230px) minmax(0,1fr)}
+.r-sec .n-stats,.n-stats{grid-template-columns:repeat(4,1fr)}
+.n-hb .r-hb-r{grid-template-columns:104px minmax(0,1fr)}
+.n-hb .r-hb-r>div{min-width:0}
+.n-hb .r-hb-r b{white-space:nowrap}
+.n-venn svg{max-width:640px}
+.n-venn text{font-family:'Noto Sans SC',sans-serif;fill:#33241C;text-anchor:middle}
+.n-venn .h{font-size:18px;font-weight:700}
+.n-venn .s{font-size:15px}
+.n-rg{margin:12px 0}
+.n-rg-ax,.n-rg-r{display:grid;grid-template-columns:176px minmax(0,1fr);gap:4px 12px}
+.n-rg-ax>div:last-child{position:relative;height:18px;font-size:.72rem;color:var(--mute)}
+.n-rg-ax em{position:absolute;font-style:normal;transform:translateX(-50%)}
+.n-rg-ax em:first-child{transform:none}
+.n-rg-ax em:last-child{transform:translateX(-100%)}
+.n-rg-r{padding:7px 0;border-top:1px solid var(--line);align-items:center}
+.n-rg-r .n{font-size:.82rem;line-height:1.35}
+.n-rg-r .tr{position:relative;height:14px;background:#F2EADC;border-radius:4px}
+.n-rg-r .tr i{position:absolute;top:0;bottom:0;border-radius:4px}
+.n-rg-r .tr u{position:absolute;top:-8px;bottom:-8px;width:2px;background:#33241C;text-decoration:none}
+.n-rg-r .t{grid-column:2;font-size:.76rem;color:var(--mute)}
+.n-bort{margin:6px 0}
+.n-br{display:flex;gap:2px;font-size:.76rem;color:var(--mute);margin-bottom:3px}
+.n-br span{border-bottom:2px solid var(--line);padding-bottom:2px;min-width:0}
+.n-seg{display:flex;gap:2px;height:32px}
+.n-seg span{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.76rem;min-width:0;overflow:hidden;white-space:nowrap}
+.n-seg span:first-child{border-radius:4px 0 0 4px}
+.n-seg span:last-child{border-radius:0 4px 4px 0}
+.n-seg span.dk{color:#33241C}
+.n-pol h4{margin:0 0 8px}
+.n-flip{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin:12px 0}
+.n-flip>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px}
+.n-flip span{display:block;font-size:.76rem;color:var(--mute)}
+.n-flip strong{font-family:'Noto Serif SC',serif;font-size:1.1rem;color:var(--brick)}
+.n-flip p{margin:6px 0 0;font-size:.86rem;line-height:1.6}
+.n-flip>i{font-style:normal;font-size:1.4rem;color:var(--brick)}
+.n-lang{display:grid;gap:8px;margin:10px 0}
+.n-lang>div{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:10px}
+.n-lang span{font-weight:500;font-size:.9rem}
+.n-lang p{margin:0;padding:9px 14px;border-radius:6px;font-size:.88rem;color:#fff}
+.n-lang em{font-style:normal;font-size:.76rem;opacity:.95}
+.n-lang .m{background:linear-gradient(90deg,#008FA6 72%,#B23A22)}
+.n-lang .h{background:linear-gradient(90deg,#B23A22 72%,#008FA6)}
+.n-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:12px 0}
+.n-12>div{background:#F2EADC;border-radius:4px;text-align:center;padding:8px 1px;min-height:74px;font-size:.72rem;line-height:1.3;color:var(--mute)}
+.n-12 b{display:block;font-size:.9rem;font-weight:500}
+.n-12 .on{background:var(--c1);color:#fff}
+.n-12 span{display:block;margin-top:3px;font-size:.68rem}
+.n-ing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.n-ing>div{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:10px 12px}
+.n-ing b{font-size:.84rem;color:var(--brick)}
+.n-ing p{margin:4px 0 0;font-size:.84rem;line-height:1.55}
+.n-dish{grid-template-columns:repeat(4,minmax(0,1fr))}
+.n-gods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:12px 0}
+.n-gods>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 8px;text-align:center}
+.n-gods b{display:block;font-size:.8rem;font-weight:500;color:var(--mute);line-height:1.35;min-height:2.7em}
+.n-gods span{font-family:'Noto Serif SC',serif;font-size:1.1rem;color:var(--brick)}
+.n-steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:12px 0;padding:0}
+.n-steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0;min-width:0;position:relative}
+.n-steps li::before{content:counter(s);display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--brick);color:#fff;font-size:.76rem;margin-right:6px}
+.n-steps span{font-size:.74rem;color:var(--mute)}
+.n-steps strong{display:block;margin-top:6px;font-weight:500}
+.n-steps p{margin:4px 0 0;font-size:.82rem;line-height:1.55}
+.n-vs{margin:14px 0}
+.n-vs-r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,1.3fr);gap:10px;padding:9px 6px;border-top:1px solid var(--line);font-size:.86rem;line-height:1.5;background:var(--paper)}
+.n-vs-r.h{border-top:0;font-weight:700;background:#EFE5D3;border-radius:6px 6px 0 0}
+.n-vs-r .a{font-weight:500}
+.n-vs-r .r-v{display:block;width:max-content;margin-top:3px;font-weight:400}
+@media (max-width:860px){
+.r-split.n-devs,.r-split.n-devs:has(>.r-fig:first-child){grid-template-columns:minmax(0,1fr)}
+.n-devs .r-fig{max-width:220px}
+.r-sec .n-stats,.n-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.n-rg-ax,.n-rg-r{grid-template-columns:minmax(0,1fr)}
+.n-rg-ax>div:first-child{display:none}
+.n-rg-r .t{grid-column:1}
+.n-flip{grid-template-columns:minmax(0,1fr)}
+.n-flip>i{transform:rotate(90deg);justify-self:center;line-height:1}
+.n-12{grid-template-columns:repeat(6,minmax(0,1fr))}
+.n-ing,.n-dish{grid-template-columns:repeat(2,minmax(0,1fr))}
+.n-gods{grid-template-columns:repeat(3,minmax(0,1fr))}
+.n-steps{grid-template-columns:minmax(0,1fr)}
+.n-vs-r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.n-vs-r .a{grid-column:1/-1}
+.n-vs-r.h .a{display:none}
+}
+#side{padding:22px 0}
+#side .brand{padding:0 20px 14px;font-size:1.08rem}
+.g-hero{min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--brick-d)}
+.g-hero>img{z-index:0;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.g-hero::before{content:"";z-index:1;position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,10,6,.05) 0,rgba(30,10,6,.45) 34%,rgba(30,10,6,.82) 62%,rgba(30,10,6,.92) 100%)}
+.g-hero>*:not(img){position:relative;z-index:2}
+.g-hero::after{position:absolute;z-index:3}
+.g-hero h1,.g-hero dl,.g-hero .eyebrow{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.g-hero dt{opacity:.9}
+.g-hero .eyebrow{opacity:1}
+.g-cr{margin:12px 0 4px;font-size:.68rem;color:#F0E3D6}
+.g-cr a{color:inherit}
+.g-stats{margin-bottom:22px}
+.g-stats b,.g-w4 b{font-size:1.08rem;word-break:keep-all}
+.g-w4{grid-template-columns:repeat(4,1fr);margin:10px 0 12px}
+.g-steps{list-style:none;margin:6px 0 0;padding:0;font-size:.9rem}
+.g-steps li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:10px;margin:0;padding:6px 0;border-top:1px dashed var(--line);line-height:1.5}
+.g-steps li:first-child{border-top:0}
+.g-steps span{font-size:.76rem;color:var(--mute);padding-top:2px}
+.g-steps a{color:inherit}
+.g-steps li.k{background:#F6E9D4;margin:0 -8px;padding:6px 8px;border-radius:6px;border-top:0}
+.g-steps li.k span{color:var(--brick);font-weight:700}
+.g-steps li.w{color:var(--brick-d)}
+.g-days{margin-bottom:20px}
+.g-route{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important;margin-bottom:6px}
+.g-map{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.g-rt{fill:none;stroke:var(--c1,#B23A22);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.g-mk circle{fill:#7A2B1C;stroke:#fff;stroke-width:3}
+.g-mk .n{fill:#fff;font:700 18px 'Noto Sans SC',sans-serif;text-anchor:middle}
+.g-mk .l{fill:#33241C;font:500 24px 'Noto Sans SC',sans-serif;text-anchor:middle;paint-order:stroke;stroke:rgba(255,255,255,.8);stroke-width:4}
+.g-mk .l.e2{font-size:20px;fill:#6B5E50}
+.g-mk.e3 .l{text-anchor:end}
+.g-mk.off circle{fill:#9A8C7C}
+.g-legs{list-style:none;margin:0;padding:0;font-size:.86rem}
+.g-legs li{margin:0;padding:8px 0;border-top:1px solid var(--line)}
+.g-legs li:first-child{border-top:0;padding-top:0}
+.g-legs span{font-size:.72rem;color:var(--mute);margin-right:6px}
+.g-legs p{margin:2px 0 0;line-height:1.5}
+.g-banner{margin:0 0 16px;position:relative}
+.g-banner img{display:block;width:100%;height:230px;object-fit:cover;border-radius:10px;background:#E9DFCE}
+.g-banner.melaka img{object-position:center 40%}
+.g-banner figcaption{font-size:.68rem;color:var(--mute);margin-top:4px}
+.g-banner figcaption a{color:inherit}
+.g-picks{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;margin:20px 0 0;font-size:.84rem}
+.g-picks b{flex-basis:100%;font-weight:500;font-size:.82rem}
+.g-picks a{padding:2px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:var(--ink);min-height:28px;display:inline-flex;align-items:center}
+.g-picks a:hover{border-color:var(--brick);color:var(--brick)}
+.r-tl::before{left:98px}
+.r-tl li{grid-template-columns:112px minmax(0,1fr)}
+.r-tl li::after{left:93px}
+.r-y{padding-right:24px}
+.r-tl p{font-size:.9rem;color:inherit}
+.g-tr h4{margin:0 0 8px}
+.g-tr{margin:12px 0 16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+.g-ban .r,.g-ban .h{display:grid;grid-template-columns:38px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:4px;font-size:.8rem}
+.g-ban .h>div{position:relative;height:14px;font-size:.66rem;color:var(--mute)}
+.g-ban em{position:absolute;font-style:normal;transform:translateX(-50%)}
+.g-ban em:first-child{transform:none}
+.g-ban em:last-child{transform:translateX(-100%)}
+.g-ban .r>div{position:relative;height:22px;background:#F2EADC;border-radius:4px;overflow:hidden}
+.g-ban .r i{position:absolute;top:0;bottom:0}
+.g-ban .b{background:#B23A22}
+.g-ban .q{background:repeating-linear-gradient(45deg,#B23A22 0 5px,#E9C7BB 5px 10px)}
+.g-ban .r b{position:absolute;top:3px;transform:translateX(-50%);font-size:.7rem;font-weight:500;color:#fff;white-space:nowrap}
+.g-ban .k{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:3px;vertical-align:-1px}
+.g-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.g-week>div{background:#DCEBE3;color:#1F5240;border-radius:4px;text-align:center;padding:8px 1px;min-height:70px;font-size:.68rem;line-height:1.3}
+.g-week>div.p{background:#F6E9D4;color:#6B4A10}
+.g-week b{display:block;font-size:.88rem;font-weight:500;margin-bottom:3px}
+.g-cards{list-style:none;padding:0;margin:10px 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px}
+.g-cards li{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.9rem;line-height:1.6}
+.g-check li{border-top:3px solid var(--gold)}
+.g-check li>strong:first-child::before{content:"☐ ";color:var(--brick)}
+@media (max-width:860px){
+#side{padding:6px 8px 0}
+.g-hero{min-height:420px}
+.g-w4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-route,.g-tr{grid-template-columns:minmax(0,1fr)!important}
+.g-banner img{height:170px}
+.g-mk .l{font-size:30px}
+.g-mk .l.e2{font-size:25px}
+}
+/* 側欄分頁：上下堆疊；只有一個分頁時由 JS 隱藏 */
+#side .tabs{display:flex;flex-direction:column;gap:4px;padding:0 12px 12px;margin:0 0 8px;border-bottom:1px solid rgba(255,255,255,.2)}
+#side .tabs a{flex:none;text-align:left;padding:8px 12px;font-size:.9rem;line-height:1.35;border-radius:6px;border:1px solid rgba(255,255,255,.22)}
+#side .tabs a.cur,#side .tabs a.cur:hover{background:var(--gold);border-color:var(--gold);color:#33241C;font-weight:700}
+#side .tabs[hidden],#side .sub[hidden]{display:none}#side .sub a{padding:5px 12px 5px 24px;font-size:.82rem;line-height:1.4}
+.city{--c:var(--brick)}
+@media (max-width:860px){
+ #side{display:block;padding:6px 8px 0;overflow:visible}#side .tabs{flex-direction:row;padding:0 0 4px;margin:0;border-bottom:0}#side .tabs a{flex:1;text-align:center;padding:6px 2px;font-size:.78rem}
+ #side .sub{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}#side .sub a{padding:8px 9px;font-size:.78rem;flex:0 0 auto}
+}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 36px}
+.cmp article{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--brick);border-radius:10px;padding:16px 18px}
+.cmp article.b{border-top-color:var(--gold)}
+.cmp h3{font-family:'Noto Serif SC',serif;margin:0 0 4px;font-size:1.15rem}
+.cmp .route{font-size:.86rem;color:var(--mute);margin:0 0 10px}
+.cmp ul{margin:0;padding-left:1.1em;font-size:.9rem}
+.cmp .go{display:inline-block;margin-top:12px;background:var(--brick);color:#fff;text-decoration:none;border-radius:99px;padding:4px 16px;font-size:.86rem}
+.cmp article.b .go{background:#9A6524}
+.cmp article.c{border-top-color:#4D6E8A}
+.cmp article.c .go{background:#4D6E8A}
+.tbl tbody th{background:#EEF3EF}
+@media (max-width:600px){table.tbl{font-size:13px;table-layout:fixed}table.tbl th:first-child{width:4.2em}table.tbl th,table.tbl td{padding:5px 4px}}
+@media (max-width:1100px){.cmp{grid-template-columns:1fr}}
+.fam{font-size:.84rem;background:#EEF3EF;border-radius:6px;padding:6px 9px;margin:6px 0 0;line-height:1.55}
+.fam b{color:var(--brick-d)}
+.crowd{font-size:.8rem;color:var(--mute);margin:6px 0 0}
+.stay{background:var(--paper);border:1px dashed var(--brick);border-radius:8px;padding:10px 14px;font-size:.9rem;margin:10px 0 0}
+table.tbl{width:100%;border-collapse:collapse;font-size:.86rem;margin:8px 0 24px;background:var(--paper)}
+table.tbl th,table.tbl td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.tbl th{background:#E7EDE8}
+.tblw{overflow-x:auto}
+@media (max-width:860px){.cmp{grid-template-columns:1fr}}
+
+</style></head><body>
+<div id="bar"></div>
+<nav id="side" aria-label="章节">
+<div class="brand">春节浙江 · 三条慢线<small>2027/02/07–02/13</small></div>
+<div class="tabs" aria-label="分页"><a data-tab="home" href="#home">总览</a><a data-tab="a" href="#a">A 线 · 西</a><a data-tab="b" href="#b">B 线 · 中东</a><a data-tab="c" href="#c">C 线 · 台州</a></div>
+<div class="sub" data-sub="home"><a href="#cmp">怎么选</a><a href="#fam">老人小孩</a><a href="#road">路上须知</a><a href="#src">来源</a></div>
+<div class="sub" data-sub="a" hidden><a href="#a-days">每日安排</a><a href="#a-map">路线地图</a><a href="#a-tonglu">桐庐</a><a href="#a-jiande">建德</a><a href="#a-jiangshan">江山</a></div>
+<div class="sub" data-sub="b" hidden><a href="#b-days">每日安排</a><a href="#b-map">路线地图</a><a href="#b-pujiang">浦江</a><a href="#b-jinyun">缙云</a><a href="#b-xianju">仙居</a></div>
+<div class="sub" data-sub="c" hidden><a href="#c-days">每日安排</a><a href="#c-map">路线地图</a><a href="#c-tiantai">天台</a><a href="#c-linhai">临海</a></div>
+</nav>
+<main>
+<div data-view="home" data-home="#home" data-prefix="#home-">
+<header class="hero g-hero"><img src="春节自驾图片/place-44.jpg" alt="江郎山" width="1200" height="800" decoding="async" onerror="this.remove()"><div class="eyebrow">杭州 → 浙西南 / 浙中东 / 台州 → 杭州</div><h1>春节浙江慢慢开<br>三条老少皆宜的路线</h1>
+<dl><dt>日期</dt><dd>2027/2/7（初二）出发 · 2/13（初八）回杭州 · 6 晚</dd><dt>同行</dt><dd>两位长辈 · 小孩 · 自驾</dd><dt>路线</dt><dd>A 线：桐庐 → 建德 → 江山　B 线：浦江 → 缙云 → 仙居　C 线：天台 → 临海</dd><dt>查证日</dt><dd>2026-12-18</dd></dl>
+<p class="g-cr">图：江郎山。Tyj1982338 · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Mount_Jianglang.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></header>
+<div class="wrap">
+<div class="r-stats g-stats">
+<div><b>6 晚</b><span>A、B 线 3 个住处各 2 晚；C 线天台 2 晚 + 临海 4 晚</span></div>
+<div><b>≈ 820 / 630 / 515 km</b><span>A / B / C 线全程，OSRM 道路估算加总，不是实测</span></div>
+<div><b>287 / 210 / 215 km</b><span>2/13 回杭州那一段，A / B / C 线；当天是返程高峰</span></div>
+<div><b>2/5–2/13</b><span>2027 春节放假 9 天，已确认（<a href="https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml" target="_blank" rel="noopener">国务院办公厅通知</a>）</span></div></div>
+<div class="alert"><p><strong>先看这句</strong>：2/13（初八）是假期最后一天，三条线都要在这天开长途回杭州。2026 年春节返程时，沪昆杭州方向、诸永等路段都有缓行（<a href="https://news.hangzhou.com.cn/zjnews/content/2026-02/21/content_9180449.htm" target="_blank" rel="noopener">杭州网 2026</a>）。💭 三条线都排成 07:00 出发；B、C 线回程比 A 线短 70 km 以上，更保险。</p></div>
+<div class="alert"><p><strong>台州府城</strong>：2026 年初一到初四累计超过百万人次，初四单日 29.1 万人次（<a href="https://www.jjckb.cn/20260222/9a254c3d449f478bb4d44267e08b7266/c.html" target="_blank" rel="noopener">经济参考网</a>），周边道路也有限行（<a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网</a>）。C 线进府城都排在清晨，中午前离开。</p></div>
+<div class="alert"><p><strong>高速免费</strong>：照往年惯例和现行规则推估为 2/5 00:00 到 2/13 24:00，7 座以下小客车适用，以驶离出口的时间判断（<a href="https://jtw.beijing.gov.cn/xxgk/zcjd/202001/t20200102_1552436.html" target="_blank" rel="noopener">交通运输部规则</a>）。2027 年的专项公告还没查到。</p></div>
+<p class="legend">🏅 必去　🔶 可选（人多或体力消耗大，可以跳过）　⚠️ 来源冲突、可能过时或只有单一弱来源　💭 我的推论或建议　人流／拥堵星级沿用 2026-12-07 的《春节自驾调研》，1 星最松、5 星最挤</p>
+<section id="cmp" style="scroll-margin-top:52px"><h2 class="sec-t">三条路线怎么选</h2><div class="cmp">
+<article><h3>A 线 · 西线</h3><p class="route">杭州 → 桐庐 → 建德（住梅城 2 晚）→ 江山（廿八都 2 晚、江郎山 2 晚）→ 杭州</p>
+<ul><li>景点最多：古村、溶洞坐船、缆车、滑道、丹霞山</li><li>小孩最开心：大慈岩滑道、灵栖洞坐船、一线天</li><li>缺点：2/9 要开约 2 小时，2/13 回程最长（287 km）</li><li>热门程度：严州古城、寿昌、廿八都春节都偏挤（★★★★）</li></ul>
+<a class="go" href="#a">看 A 线 →</a></article>
+<article class="b"><h3>B 线 · 中东线</h3><p class="route">杭州 → （桐庐）→ 浦江（2 晚）→ 缙云（2 晚）→ 仙居（2 晚）→ 杭州</p>
+<ul><li>节奏最慢：中间有一整天休息日，古村都是平路</li><li>老人最轻松：嵩溪、河阳、皤滩都不用爬山</li><li>缺点：最有名的神仙居春节极挤，要预约，否则只剩古村</li><li>回程较短（210 km）</li></ul>
+<a class="go" href="#b">看 B 线 →</a></article>
+<article class="c"><h3>C 线 · 台州</h3><p class="route">杭州 → 天台（2 晚）→ 临海（4 晚）→ 杭州</p>
+<ul><li>搬行李最少：只换一次住处，临海连住 4 晚</li><li>都在走路范围：住在府城旁边，东湖、紫阳街、城墙都走得到</li><li>缺点：临海府城春节是全省最挤的古城之一，只能清晨去</li><li>照你的要求不去熊出没、溪望乐园，小孩玩的东西偏少</li></ul>
+<a class="go" href="#c">看 C 线 →</a></article></div>
+<h3>特色对照</h3><div class="tblw"><table class="tbl"><thead><tr><th></th><th>A 线 · 西</th><th>B 线 · 中东</th><th>C 线 · 台州</th></tr></thead><tbody>
+<tr><th>主题</th><td>古村、溶洞、缆车滑道、丹霞山</td><td>平路古村、花灯、云海栈道（可选）</td><td>千年府城、湖景、岩洞古寺</td></tr>
+<tr><th>住处</th><td>3 处 × 2 晚</td><td>3 处 × 2 晚</td><td>2 处（2 晚 + 4 晚）</td></tr>
+<tr><th>全程（估）</th><td>≈ 820 km</td><td>≈ 630 km</td><td>≈ 515 km</td></tr>
+<tr><th>出发后最长一段</th><td>寿昌 → 廿八都 165 km</td><td>浦江 → 缙云 134 km</td><td>杭州 → 天台 182 km</td></tr>
+<tr><th>回杭州</th><td>287 km</td><td>210 km</td><td>215 km</td></tr>
+<tr><th>老人 💭</th><td>山景多台阶，靠缆车、景交车</td><td>大多平路，有一整天休息日</td><td>每天只排半天，湖景平路；城墙、巾山要爬</td></tr>
+<tr><th>小孩亮点</th><td>大慈岩滑道、灵栖洞坐船、一线天</td><td>花灯、古戏台、溪边</td><td>城墙、浮桥、湖边空地</td></tr>
+<tr><th>最挤的点</th><td>严州古城、寿昌、廿八都 ★★★★</td><td>神仙居、仙都 ★★★★★</td><td>临海府城、紫阳街 ★★★★★</td></tr>
+<tr><th>适合 💭</th><td>小孩有体力、想看山</td><td>以爸妈体力为主</td><td>不想常换旅馆、想慢慢住</td></tr>
+</tbody></table></div>
+<p>💭 <b>怎么选</b>：小孩想玩、想看山选 A；以爸妈体力为主选 B；不想一直搬行李、想住在古城旁边慢慢逛选 C。A、B 线的第一天都能去桐庐古村。</p></section>
+<section id="fam" style="scroll-margin-top:52px"><h3>老人小孩通用提醒（💭 建议，不是来源原话）</h3><ul class="g-cards g-check">
+<li><strong>每天一个主景点：</strong>上午玩、下午回住处休息，最晚 17:00 前到下一个住处。</li>
+<li><strong>2 月山里湿冷：</strong>洞里、山上更冷，准备防滑鞋、保暖外套、雨具；没查长期平均气温，出发前看天气预报。</li>
+<li><strong>古村石板路：</strong>推车在古街多半能推，碰到台阶、桥面要抬；背带比推车方便。</li>
+<li><strong>缆车、滑道、坐船：</strong>身高和年龄限制大多没查到，到售票处先问清楚再买。</li>
+<li><strong>证件：</strong>景区多数实名预约。台胞证、护照能不能在线预约、能不能享老人优惠没查到，带原件、准备现场排队。</li>
+<li><strong>吃饭：</strong>本页没查证餐厅；古村里吃饭选择少，先在镇上或县城吃。</li></ul></section>
+<section class="city" id="road"><header class="city-h"><h2>路上须知</h2><div class="foreign">放假 · 高速 · 返程 · 景区</div></header>
+<h3>出发前确认</h3><ul class="g-cards g-check">
+<li><strong>景区春节公告：</strong>大慈岩、灵栖洞、廿八都、江郎山、河阳、神仙居的 2027 春节票价和开放时间都没查到，出发前一周查各景区公众号。</li>
+<li><strong>预约：</strong>神仙居一定要提前预约；2025 年初一满额后不卖票（<a href="https://zj.people.com.cn/n2/2025/0130/c186327-41123940.html" target="_blank" rel="noopener">人民网</a>）。</li>
+<li><strong>免票陷阱：</strong>江山的淡季免票（截图说“4 月前免票”）明确不含春节（<a href="https://tidenews.com.cn/news.html?id=3339847" target="_blank" rel="noopener">潮新闻</a>）。</li>
+<li><strong>府城停车：</strong>2026 年春节临海府城周边限行，另开临时停车场和接驳专线（<a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网</a>）；2027 年的安排要等公告。</li>
+<li><strong>仙都换乘：</strong>2025 年初一到初六，一般车辆要在游客中心换乘（<a href="https://www.lsnews.com.cn/news/679590ec49bea57c262ad7f2.html" target="_blank" rel="noopener">缙云发布</a>）。</li></ul>
+<h3>路线与交通</h3><ul class="g-cards g-info">
+<li><strong>车程数字：</strong>全部用 OSRM 估算，高德网页在 2026-12-18 打不开路线查询，没拿到实测；出发当天用高德/百度导航为准。</li>
+<li><strong>返程堵点：</strong>2026 春节返程缓行点在<a href="https://news.hangzhou.com.cn/zjnews/content/2026-02/21/content_9180449.htm" target="_blank" rel="noopener">杭州网</a>，只看你实际导航会经过的路段。</li>
+<li><strong>停车：</strong>廿八都原停车场只有 89 个车位（<a href="https://finance.sina.com.cn/jjxw/2026-04-23/doc-inhvmfcs9065893.shtml" target="_blank" rel="noopener">新浪 2026</a>）；古村、古镇都早上到比较好停。</li>
+<li><strong>和 2/14 航班的关系：</strong>爸妈 2/14 09:25 从萧山 T4 起飞，所以 2/13 回杭州后不要再排行程，晚上早睡。</li></ul></section>
+<section id="src" style="scroll-margin-top:52px"><h2 class="sec-t">来源</h2><details><summary>展开所有来源</summary><h4>放假与交通</h4><ul><li><a href="https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml" target="_blank" rel="noopener">国务院办公厅 2027 放假通知（人社部转载）</a></li><li><a href="https://jtw.beijing.gov.cn/xxgk/zcjd/202001/t20200102_1552436.html" target="_blank" rel="noopener">高速免费规则（北京市交通委转载交通运输部解读，2012）</a></li><li><a href="https://news.hangzhou.com.cn/zjnews/content/2026-02/21/content_9180449.htm" target="_blank" rel="noopener">杭州网：2026 春节返程缓行点</a></li><li><a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM 路线估算</a></li></ul><h4>桐庐</h4><ul><li><a href="https://gs.ctrip.com/html5/you/sight/688/1418521.html" target="_blank" rel="noopener">携程：环溪村</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/688/143919.html" target="_blank" rel="noopener">携程：深澳村</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/688/144149.html" target="_blank" rel="noopener">携程：荻浦村</a></li><li><a href="https://zj.ifeng.com/c/8gc2zQH9P6L" target="_blank" rel="noopener">凤凰网：桐庐乡村春节 2025</a></li><li><a href="https://i.ifeng.com/c/8S5pKzJUFga" target="_blank" rel="noopener">凤凰网：深澳老茶馆</a></li></ul><h4>建德</h4><ul><li><a href="https://www.jdnews.com.cn/xwjsb/content/2026-02/26/content_9879498.html" target="_blank" rel="noopener">建德融媒体：2026 春节实绩</a></li><li><a href="https://www.news.cn/culture/20260212/f73bb508e0cc448caff23460ec6e0224/c.html" target="_blank" rel="noopener">新华网：严州古城 2026 长桌宴与正月活动</a></li><li><a href="https://www.news.cn/culture/20260209/dd33934093324d409c6080e2dc11d520/c.html" target="_blank" rel="noopener">新华网：寿昌 2026 民俗活动</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/Jiande687/143583.html" target="_blank" rel="noopener">携程：大慈岩</a></li><li><a href="https://touch.piao.qunar.com/touch/detail.htm?id=14978" target="_blank" rel="noopener">去哪儿：大慈岩点评</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/Jiande687/49790.html" target="_blank" rel="noopener">携程：灵栖洞天</a></li><li><a href="https://hznews.hangzhou.com.cn/chengshi/content/2026-06/19/content_9241923.htm" target="_blank" rel="noopener">杭州网：建德免票只含大门票（2026.6）</a></li></ul><h4>江山</h4><ul><li><a href="https://gs.ctrip.com/html5/you/sight/1000/16771.html" target="_blank" rel="noopener">携程：廿八都</a></li><li><a href="https://finance.sina.com.cn/jjxw/2026-04-23/doc-inhvmfcs9065893.shtml" target="_blank" rel="noopener">新浪：廿八都 2026 春节停车</a></li><li><a href="https://tidenews.com.cn/news.html?id=3339847" target="_blank" rel="noopener">潮新闻：江山淡季免票不含春节</a></li><li><a href="https://finance.sina.com.cn/jjxw/2025-01-24/doc-inefyuys4463411.shtml" target="_blank" rel="noopener">衢州日报：2025 春节江山活动</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/1000/16223.html" target="_blank" rel="noopener">携程：江郎山</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/174/139875.html" target="_blank" rel="noopener">携程：清漾毛氏文化村</a></li></ul><h4>台州（C 线）</h4><ul><li><a href="https://gs.ctrip.com/html5/you/sight/tiantaicounty1445965/69342868.html" target="_blank" rel="noopener">携程：明岩古寺</a></li><li><a href="https://www.jjckb.cn/20260222/9a254c3d449f478bb4d44267e08b7266/c.html" target="_blank" rel="noopener">经济参考网：台州府城 2026 春节</a></li><li><a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网：台州府城 2026 春节惠民措施</a></li><li><a href="https://www.donews.com/news/detail/4/6433331.html" target="_blank" rel="noopener">DoNews：临海古城 2026 春节</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/544/62848.html" target="_blank" rel="noopener">携程：东湖</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/544/144702.html" target="_blank" rel="noopener">携程：巾山·龙兴寺</a></li><li><a href="https://tzapp.taizhou.com.cn/webDetails/news?id=3482804&tenantId=64" target="_blank" rel="noopener">台州新闻：溪望谷停车指南 2024</a></li><li><a href="https://tz.zjol.com.cn/xw18022/rdjj18023/202602/t20260225_31522017.shtml" target="_blank" rel="noopener">浙江在线：临海 2026 春节</a></li></ul><h4>浦江 · 缙云 · 仙居</h4><ul><li><a href="https://you.ctrip.com/sight/pujiang1002/143266715.html" target="_blank" rel="noopener">携程：嵩溪村</a></li><li><a href="https://www.ihchina.cn/project_details/31528.html" target="_blank" rel="noopener">中国非遗网：浦江板凳龙</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/1021/56346.html" target="_blank" rel="noopener">携程：河阳古民居</a></li><li><a href="https://www.dahepiao.com/lvyounews1/20240829485111.html" target="_blank" rel="noopener">大河票务：河阳票价（第三方）</a></li><li><a href="https://thirdpage.thepaper.cn/h5/jrtt/30083482" target="_blank" rel="noopener">澎湃：河阳 2025 春节</a></li><li><a href="https://www.lsnews.com.cn/news/679590ec49bea57c262ad7f2.html" target="_blank" rel="noopener">缙云发布：仙都 2025 春节交通</a></li><li><a href="https://m.bendibao.com/show757749_5.html" target="_blank" rel="noopener">本地宝：皤滩（无日期）</a></li><li><a href="https://tidenews.com.cn/news.html?id=3386409" target="_blank" rel="noopener">潮新闻：仙居花灯</a></li><li><a href="https://zj.people.com.cn/n2/2025/0130/c186327-41123940.html" target="_blank" rel="noopener">人民网：神仙居 2025 初一满额</a></li><li><a href="https://www.sohu.com/a/987526873_121106832" target="_blank" rel="noopener">搜狐转载：台州景区 2026 春节交通（未取得原公告）</a></li><li><a href="https://i.ifeng.com/c/8wtL8vERFeO" target="_blank" rel="noopener">凤凰网：神仙居 2026 国庆限流</a></li><li><a href="https://gs.ctrip.com/html5/you/sight/402/16209.html" target="_blank" rel="noopener">携程：神仙居</a></li></ul><h4>截图（用户提供）</h4><ul><li>小红书截图 6 张：红星、谢坚深英雄、边南 LEVART、阿璇 ZHENG、Melody咩咩、中国旅味。原帖未打开，内容只当作参考。</li></ul></details></section>
+</div></div>
+
+<div data-view="a" data-home="#a" data-prefix="#a-" hidden>
+<header class="hero g-hero"><img src="春节自驾图片/place-47.jpg" alt="廿八都珠坡桥" width="1200" height="800" decoding="async" onerror="this.remove()"><div class="eyebrow">古村 · 溶洞 · 缆车滑道 · 丹霞山</div><h1>A 线 · 桐庐 → 建德 → 江山</h1><p class="g-cr">图：廿八都珠坡桥。Zhangzhugang · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Jiangshan_Nianbadu_2012.08.20_11-33-03.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></header>
+<div class="wrap"><p class="legend">🏅 必去　🔶 可选（人多或体力消耗大，可以跳过）　⚠️ 来源冲突、可能过时或只有单一弱来源　💭 我的推论或建议　人流／拥堵星级沿用 2026-12-07 的《春节自驾调研》，1 星最松、5 星最挤</p>
+<section id="a-days" style="scroll-margin-top:52px"><h2 class="sec-t">每日安排</h2><div class="days"><article class="day"><h3>2/7（日）初二</h3><ol class="g-steps"><li><span>09:00</span><div>杭州出发 💭 晚点出门避开早高峰</div></li><li><span>上午</span><div><a href="#a-huanxi">环溪村</a>（约 67 km · OSRM 估 50 分钟）</div></li><li><span>中午</span><div><a href="#a-shenao">深澳古村</a>吃饭、老茶馆歇脚</div></li><li><span>下午</span><div>🔶 <a href="#a-dipu">荻浦</a> → 开往梅城（约 62 km · OSRM 估 47 分钟）入住</div></li><li class="w"><span>注意</span><div>初二片区有春节活动，三村不必全逛</div></li></ol></article><article class="day"><h3>2/8（一）初三</h3><ol class="g-steps"><li><span>08:00</span><div>出发去<a href="#a-daciyan">大慈岩</a>（约 58 km · OSRM 估 50 分钟）</div></li><li><span>上午</span><div>缆车上山 → 悬空寺 → 下山：小孩坐滑道、老人坐缆车</div></li><li><span>下午</span><div>回梅城午休</div></li><li><span>傍晚前</span><div>🔶 <a href="#a-yanzhou">严州古城</a>白天逛街巷</div></li><li class="w"><span>注意</span><div>晚上虾灯巡游人最多，要看就停好车走路去</div></li></ol></article><article class="day"><h3>2/9（二）初四</h3><ol class="g-steps"><li><span>09:00</span><div>退房 → <a href="#a-lingqi">灵栖洞</a>（约 48 km · OSRM 估 37 分钟）坐船游洞</div></li><li><span>中午</span><div>🔶 <a href="#a-shouchang">寿昌古镇</a>吃饭（约 5 km）</div></li><li><span>下午</span><div>开往廿八都（约 165 km · OSRM 估 115 分钟），入住古镇</div></li><li class="w"><span>注意</span><div>A 线行程最满的一天，车程最长那段放在下午</div></li></ol></article><article class="day"><h3>2/10（三）初五</h3><ol class="g-steps"><li><span>上午</span><div><a href="#a-nianbadu">廿八都</a>早上人少时逛：浔里街、文昌阁、珠坡桥</div></li><li><span>中午</span><div>回房午休</div></li><li><span>下午</span><div>🔶 <a href="#a-fengling">枫岭关</a>（约 9 km · OSRM 估 7 分钟）</div></li><li class="w"><span>注意</span><div>全天不换住处，最轻松的一天</div></li></ol></article><article class="day"><h3>2/11（四）初六</h3><ol class="g-steps"><li><span>09:30</span><div>退房 → <a href="#a-qingyang">清漾村</a>（约 46 km · OSRM 估 35 分钟）</div></li><li><span>下午</span><div>到江郎山山下入住（约 6 km）</div></li><li><span>傍晚</span><div>💭 山下散步，远看三爿石</div></li></ol></article><article class="day"><h3>2/12（五）初七</h3><ol class="g-steps"><li><span>08:00</span><div><a href="#a-jianglang">江郎山</a>：游客中心坐景交车上山</div></li><li><span>上午</span><div>开明禅寺 → 会仙岩 → 一线天，原路返回</div></li><li><span>下午</span><div>回住处休息，整理行李</div></li><li class="w"><span>注意</span><div>体力好的人才往上走登天坪</div></li></ol></article><article class="day"><h3>2/13（六）初八</h3><ol class="g-steps"><li class="k"><span>07:00</span><div><strong>出发回杭州（约 287 km · OSRM 估 202 分钟）</strong></div></li><li><span>中午</span><div>到杭州</div></li><li class="w"><span>注意</span><div>假期最后一天＝返程高峰；💭 至少预留 5 小时</div></li></ol></article></div></section>
+<section id="a-map" style="scroll-margin-top:52px"><h2 class="sec-t">路线地图（示意）</h2><div class="r-split g-route"><svg class="g-map" viewBox="0 0 832.0 592.5" role="img" aria-label="路线示意地图：杭州、桐庐古村、梅城（住）、大慈岩、梅城（住）、灵栖洞·寿昌、廿八都（住）、清漾·江郎山（住）、杭州"><rect width="832.0" height="592.5" fill="#DCEBEC"/><path d="M769 596L739 602L740 584L758 566L769 581ZM-100 -100L932 -100L-100 -100L932 -100L243 -100L927 -100L839 -99L812 -86L784 -63L705 -27L680 14L661 24L613 15L567 16L503 53L520 47L543 51L578 37L614 80L682 73L746 37L771 37L815 56L877 119L911 126L932 140L932 169L876 218L834 243L880 237L913 213L930 207L932 213L932 332L921 333L905 309L887 301L840 306L819 332L837 336L874 363L877 377L868 387L842 383L873 403L865 424L837 438L826 456L858 525L860 544L834 536L795 560L775 562L761 530L743 535L731 544L696 608L679 617L642 615L664 633L664 645L621 692L-100 692Z" fill="#EFE5D3" stroke="#BFAF96" stroke-width="1.5"/><polyline points="505.8,51.4 412.2,150.3 327.5,228.7 274.7,282.8 327.5,228.7 246.7,281.1 69.4,540.9 92.2,484.2 505.8,51.4" class="g-rt"/><g class="g-mk"><circle cx="505.8" cy="51.4" r="15"/><text x="505.8" y="57.4" class="n">1</text><text x="505.8" y="29.4" class="l">杭州</text></g><g class="g-mk"><circle cx="412.2" cy="150.3" r="15"/><text x="412.2" y="156.3" class="n">2</text><text x="412.2" y="128.3" class="l">桐庐古村</text></g><g class="g-mk"><circle cx="327.5" cy="228.7" r="15"/><text x="327.5" y="234.7" class="n">3</text><text x="341.5" y="214.7" class="l">梅城（住）</text></g><g class="g-mk"><circle cx="274.7" cy="282.8" r="15"/><text x="274.7" y="288.8" class="n">4</text><text x="290.7" y="306.8" class="l">大慈岩</text></g><g class="g-mk e3"><circle cx="246.7" cy="281.1" r="15"/><text x="246.7" y="287.1" class="n">5</text><text x="232.7" y="265.1" class="l">灵栖洞·寿昌</text></g><g class="g-mk"><circle cx="69.4" cy="540.9" r="15"/><text x="69.4" y="546.9" class="n">6</text><text x="85.4" y="564.9" class="l">廿八都（住）</text></g><g class="g-mk"><circle cx="92.2" cy="484.2" r="15"/><text x="92.2" y="490.2" class="n">7</text><text x="108.2" y="470.2" class="l">清漾·江郎山（住）</text></g></svg>
+<ol class="g-legs"><li><span>1 → 2</span><strong>杭州 → 桐庐古村</strong><p>约 67 km · OSRM 估 50 分钟</p></li><li><span>2 → 3</span><strong>桐庐 → 梅城</strong><p>约 62 km · OSRM 估 47 分钟</p></li><li><span>3 ↔ 4</span><strong>梅城 ↔ 大慈岩（当天来回）</strong><p>约 58 km · OSRM 估 50 分钟（单程）</p></li><li><span>3 → 5</span><strong>梅城 → 灵栖洞 → 寿昌</strong><p>约 48 km · OSRM 估 37 分钟 ＋ 5 km</p></li><li><span>5 → 6</span><strong>寿昌 → 廿八都</strong><p>约 165 km · OSRM 估 115 分钟</p></li><li><span>6 → 7</span><strong>廿八都 → 清漾 → 江郎山</strong><p>约 46 km · OSRM 估 35 分钟 ＋ 6 km</p></li><li><span>7 → 1</span><strong>江郎山 → 杭州</strong><p>约 287 km · OSRM 估 202 分钟</p></li></ol></div><p class="r-note">地图是直线示意。距离和分钟数是 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a>（OpenStreetMap 道路资料）在 2026-12-18 的估算，不是高德/百度实测，也不含春节拥堵；OSRM 常偏乐观，💭 春节建议按 1.5 倍预留。河阳以缙云县城、嵩溪以浦江县城计算。</p></section>
+<section class="city" id="a-tonglu"><header class="city-h"><h2>桐庐 · 江南古村落</h2><div class="foreign">环溪 · 深澳 · 荻浦 · 半天</div></header><p>三个村彼此相邻，截图作者把深澳和龙门古镇归为同一种风格（较商业化），环溪最有味道。A、B 线的第一天都可以排这里。</p><div class="cards"><article class="card" id="a-huanxi"><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>环溪村（安澜桥）</strong></h4><p class="desc">周敦颐后裔聚居的古村；安澜桥是康熙二十一年（1682）建的石拱桥，桥身爬满藤蔓，桥下可近距离玩水（据你的截图）。</p><p class="meta"><span class="lb">时间与票价</span><a href="https://gs.ctrip.com/html5/you/sight/688/1418521.html" target="_blank" rel="noopener">携程</a>标全年全天开放，门票未查到收费信息。截图建议导航“水口禅寺”。</p><p class="crowd">人流 ★★（推估） · 拥堵 ★★（推估）：片区春节有活动，缺本村实测（见调研）。</p><p class="fam"><b>老人</b>：村巷平路为主，慢走 1 小时内。<b>小孩</b>：桥下溪边能玩水，冬天水冷，大人要跟着。💭 推车：主街大致可走，桥面和石阶要抬。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%8E%AF%E6%BA%AA%E6%9D%91%2C%20%E6%A1%90%E5%BA%90%E5%8E%BF" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/688/1418521.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="a-shenao"><div class="thumb"><img src="春节自驾图片/place-04.jpg" alt="深澳古村（老茶馆）" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>深澳古村（老茶馆）</strong></h4><p class="desc">三村里最商业化的一个；明代老宅改成的老茶馆还摆着八仙桌、竹椅、老茶壶，截图说 15 元一壶红茶或绿茶。</p><p class="meta"><span class="lb">时间与票价</span>点评说不收门票、停车免费，整村走一圈约 1 小时（<a href="https://gs.ctrip.com/html5/you/sight/688/143919.html" target="_blank" rel="noopener">携程点评</a>）。⚠️ 茶价：截图写 15 元，点评只说“一二十块”。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：2025 初一、初二有较多游客的报道（<a href="https://zj.ifeng.com/c/8gc2zQH9P6L" target="_blank" rel="noopener">凤凰网 2025</a>）。</p><p class="fam"><b>老人</b>：走累了直接进茶馆坐，是全天最好的休息点。<b>小孩</b>：老物件、鸟笼可以看；茶馆里要安静。💭 上午先逛，茶馆人多就换去街巷。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B7%B1%E6%BE%B3%E6%9D%91%2C%20%E6%A1%90%E5%BA%90" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/688/143919.html" target="_blank" rel="noopener">📖 携程</a><a class="chip" href="https://i.ifeng.com/c/8S5pKzJUFga" target="_blank" rel="noopener">📰 老茶馆报道</a></div><p class="credit">照片：深澳村恭思堂。猫猫的日记本 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Gongsi_Hall_in_Shen%27ao_Village_03_2016-09.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="a-dipu"><div class="thumb"><img src="春节自驾图片/place-03.jpg" alt="荻浦村" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>荻浦村</strong></h4><p class="desc">保庆堂、慈济寺和申屠氏宗祠；截图作者觉得三村里它特色最淡，后面的花海与露营区免费可进。</p><p class="meta"><span class="lb">时间与票价</span><a href="https://gs.ctrip.com/html5/you/sight/688/144149.html" target="_blank" rel="noopener">携程</a>标全年全天开放。花海是春夏景色，2 月不要期待开花。</p><p class="crowd">人流 ★★（推估） · 拥堵 ★★（推估）：与深澳共用片区车流。</p><p class="fam"><b>老人</b>：时间不够就跳过。<b>小孩</b>：草坪露营区可以跑一跑（截图说“似乎未营业”）。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8D%BB%E6%B5%A6%E6%9D%91%2C%20%E6%A1%90%E5%BA%90%E5%8E%BF" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/688/144149.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：荻浦申屠氏宗祠。猫猫的日记本 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_Memorial_Temple_for_the_Family_of_Shentu_in_Dipu_Village_05_2016-09.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article></div><div class="stay">🏠 <b>住哪里</b>：不在这里住，当天开往梅城（A 线）或浦江（B 线）。</div></section><section class="city" id="a-jiande"><header class="city-h"><h2>建德 · 梅城为基地</h2><div class="foreign">大慈岩 · 严州古城 · 灵栖洞 · 寿昌 · 住 2 晚</div></header><p>截图的建德两天一夜路线是「寿昌 → 灵栖洞 → 住严州古城 → 大慈岩」；这里改成住梅城两晚，每天只排一个主景点。</p><div class="cards"><article class="card" id="a-daciyan"><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>大慈岩风景区（江南悬空寺）</strong></h4><p class="desc">“浙西小九华”：半嵌崖壁的悬空寺、山顶双面弥勒大佛和玻璃栈道；截图建议坐缆车上山，从丛林速滑道滑下山。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 门票说法不一：<a href="https://gs.ctrip.com/html5/you/sight/Jiande687/143583.html" target="_blank" rel="noopener">携程</a>标 80 元；<a href="https://touch.piao.qunar.com/touch/detail.htm?id=14978" target="_blank" rel="noopener">去哪儿点评</a>说现场票 160 元（可能是套票）。点评说小孩没有半价票。缆车、滑道票价和身高限制<strong>没查到</strong>。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：2026 春节是建德收费景区客流前三（<a href="https://www.jdnews.com.cn/xwjsb/content/2026-02/26/content_9879498.html" target="_blank" rel="noopener">建德融媒体</a>），停车口和缆车可能排队。</p><p class="fam"><b>老人</b>：上下山都坐缆车；悬空寺、玻璃栈道有台阶也会怕高，可以在平台等。<b>小孩</b>：滑道最有吸引力，到了先问身高规定。💭 推车不适合，带背带。<br>🗺 Google 地图只能定位到大慈岩镇，到了跟着景区指示走。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E6%85%88%E5%B2%A9" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/Jiande687/143583.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="a-yanzhou"><div class="thumb"><img src="春节自驾图片/place-11.jpg" alt="严州古城（梅城）" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>严州古城（梅城）</strong></h4><p class="desc">千年府城，就住在这里，白天走街巷不用开车；2026 年春节办了千人长桌包子宴，正月里还有虾灯巡游、千灯会（新华网）。</p><p class="meta"><span class="lb">时间与票价</span>古城街巷免费进出，活动时间要等 2027 年公告。2026 年春节接待 30.6 万人次（<a href="https://www.jdnews.com.cn/xwjsb/content/2026-02/26/content_9879498.html" target="_blank" rel="noopener">建德融媒体</a>）。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★★（推估）：晚上活动最挤。</p><p class="fam"><b>老人</b>：古街平路好走，城墙上下有台阶。<b>小孩</b>：碰上虾灯巡游就看，但人多时抱着或牵紧。💭 车停在住处，走路进城。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%A5%E5%B7%9E%E5%8F%A4%E5%9F%8E%2C%20%E5%BB%BA%E5%BE%B7" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://www.news.cn/culture/20260212/f73bb508e0cc448caff23460ec6e0224/c.html" target="_blank" rel="noopener">📰 2026 春节活动</a></div><p class="credit">照片：建德梅城古镇。HoweyYuan · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Meicheng_Ancient_Town_20240728_142729.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="a-lingqi"><div class="thumb"><img src="春节自驾图片/place-18.jpg" alt="灵栖洞天" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>灵栖洞天</strong></h4><p class="desc">溶洞群：第一个灵泉洞坐小木船游地下水系，约 10 分钟；第三个洞要爬山，可以坐魔毯（<a href="https://gs.ctrip.com/html5/you/sight/Jiande687/49790.html" target="_blank" rel="noopener">携程</a>）。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 携程页面同时出现 85 元和 74 元，不确定是否含船票；点评说两段魔毯 50 元/人。建德免票活动的公告写明游船、索道另外付费（<a href="https://hznews.hangzhou.com.cn/chengshi/content/2026-06/19/content_9241923.htm" target="_blank" rel="noopener">杭州网 2026</a>）。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：停车和上船批次会接着排队。</p><p class="fam"><b>老人</b>：洞里湿滑、有台阶，穿防滑鞋；上山段坐魔毯。<b>小孩</b>：坐船进洞是亮点；洞里暗，牵好手。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%81%B5%E6%A0%96%E6%B4%9E" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/Jiande687/49790.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：灵栖洞景区内的水塘（不是洞内）。江上清风1961 · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E7%81%B5%E6%A0%96%E6%B4%9E%E6%99%AF%E5%8C%BA%E5%86%85%E7%9A%84%E6%B0%B4%E5%A1%98_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="a-shouchang"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>寿昌古镇</strong></h4><p class="desc">和灵栖洞相距约 5 km，适合当午饭点；2026 年初办了民俗踩街、舞龙舞狮和马年灯展（新华网）。</p><p class="meta"><span class="lb">时间与票价</span>2026 年春节游客超过 17 万人次（<a href="https://www.jdnews.com.cn/xwjsb/content/2026-02/26/content_9879498.html" target="_blank" rel="noopener">建德融媒体</a>）；2027 年活动没查到。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★（推估）：晚上夜市最挤，中午经过比较好。</p><p class="fam"><b>老人</b>：古街平路。<b>小孩</b>：有灯展就看灯。💭 吃完饭就出发去江山，别留到晚上。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%AF%BF%E6%98%8C%E9%95%87%2C%20%E5%BB%BA%E5%BE%B7" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://www.news.cn/culture/20260209/dd33934093324d409c6080e2dc11d520/c.html" target="_blank" rel="noopener">📰 2026 民俗活动</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住严州古城里面或旁边，傍晚走路就能逛，不用再开车找车位。没有推荐具体酒店。</div></section><section class="city" id="a-jiangshan"><header class="city-h"><h2>江山 · 廿八都与江郎山</h2><div class="foreign">廿八都 · 枫岭关 · 清漾 · 江郎山 · 住 2 + 2 晚</div></header><p>截图的江山三日路线是「廿八都（住古镇）→ 枫岭关 → 清漾 → 江郎山（住山下民宿）」，这里每段拉长成两晚。</p><div class="cards"><article class="card" id="a-nianbadu"><div class="thumb"><img src="春节自驾图片/place-47.jpg" alt="廿八都古镇（文昌阁）" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>廿八都古镇（文昌阁）</strong></h4><p class="desc">浙闽赣三省交界的边关古镇；文昌阁里有古法彩绘，画着三顾茅庐等故事，截图作者说美到失语。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 截图说“4 月前免门票”，但 2025.11–2026.3 的江山淡季免票<strong>明确不含春节</strong>（<a href="https://tidenews.com.cn/news.html?id=3339847" target="_blank" rel="noopener">潮新闻</a>），2027 春节票价没查到。携程说收费景点集中在浔里街，售票时间过后街巷可自由进出（<a href="https://gs.ctrip.com/html5/you/sight/1000/16771.html" target="_blank" rel="noopener">携程</a>）。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★★（推估）：原停车场只有 89 个车位，2026 春节另开外围停车（<a href="https://finance.sina.com.cn/jjxw/2026-04-23/doc-inhvmfcs9065893.shtml" target="_blank" rel="noopener">新浪 2026</a>）。</p><p class="fam"><b>老人</b>：住在镇里，早晚人少时再逛，中午回房休息。<b>小孩</b>：珠坡桥、古戏台好玩。💭 古镇巷道有台阶，推车会卡。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BB%BF%E5%85%AB%E9%83%BD" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/1000/16771.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：廿八都珠坡桥。Zhangzhugang · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Jiangshan_Nianbadu_2012.08.20_11-33-03.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="a-fengling"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>枫岭关（一脚踏三省）</strong></h4><p class="desc">从廿八都出来的古关隘，截图说站在这里一脚踏浙、闽、赣三省；离古镇约 9 km。</p><p class="meta"><span class="lb">时间与票价</span>时间与票价没查到；携程只把它写成廿八都的天然屏障。</p><p class="crowd">人流与拥堵：没查到资料，💭 应该比古镇少。</p><p class="fam"><b>老人</b>：路况和台阶没查到，到了看情况再决定走多远。<b>小孩</b>：“一脚踏三省”拍照很有趣。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9E%AB%E5%B2%AD%E5%85%B3%2C%20%E6%B1%9F%E5%B1%B1" target="_blank" rel="noopener">🗺 导航</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="a-qingyang"><div class="thumb"><img src="春节自驾图片/place-43.jpg" alt="清漾毛氏文化村" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>清漾毛氏文化村</strong></h4><p class="desc">江南毛氏发祥地，看宗祠、族谱展示和村落古建，玩法偏文化参观，不用爬山。</p><p class="meta"><span class="lb">时间与票价</span><a href="https://gs.ctrip.com/html5/you/sight/174/139875.html" target="_blank" rel="noopener">携程</a>写 08:00–17:30（17:00 停止入园）。⚠️ 票价：搜索摘要有 50 元（儿童、60–69 岁 25 元）和 40 元两种说法，未打开原页。淡季免票不含春节（<a href="https://tidenews.com.cn/news.html?id=3339847" target="_blank" rel="noopener">潮新闻</a>）。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：2025 春节办开蒙礼等活动（<a href="https://finance.sina.com.cn/jjxw/2025-01-24/doc-inefyuys4463411.shtml" target="_blank" rel="noopener">衢州日报 2025</a>）。</p><p class="fam"><b>老人</b>：平路为主，轻松。<b>小孩</b>：遇到开蒙礼就看看。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E6%BC%BE%E6%AF%9B%E6%B0%8F%E6%96%87%E5%8C%96%E6%9D%91%2C%20%E6%B1%9F%E5%B1%B1" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/174/139875.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：清漾毛氏祖祠。江上清风1961 · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E6%AF%9B%E6%B0%8F%E7%A5%96%E7%A5%A0_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="a-jianglang"><div class="thumb"><img src="春节自驾图片/place-44.jpg" alt="江郎山（三爿石、一线天）" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>江郎山（三爿石、一线天）</strong></h4><p class="desc">世界自然遗产丹霞地貌；一线天高 312 m、长 298 m，最窄处约 3.5 m（携程）。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 携程套票“门票含景交车”成人 105 元、儿童 15 元；另一则点评说大门票约 90 元、景交车 15 元、停车 10 元（<a href="https://gs.ctrip.com/html5/you/sight/1000/16223.html" target="_blank" rel="noopener">携程</a>）。淡季免票不含春节（<a href="https://tidenews.com.cn/news.html?id=3339847" target="_blank" rel="noopener">潮新闻</a>）。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：景交车和一线天窄道会排队。</p><p class="fam"><b>老人</b>：坐景交车到十八曲，走开明禅寺 → 会仙岩 → 一线天就原路返回；一线天到登天坪那一段陡（点评）。<b>小孩</b>：一线天很震撼；郎峰挑战路线要 3.5–4 小时，不适合小孩和老人。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%9F%E9%83%8E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%2C%20%E6%B1%9F%E5%B1%B1" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/1000/16223.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：江郎山。Tyj1982338 · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Mount_Jianglang.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article></div><div class="stay">🏠 <b>住哪里</b>：2/9–2/10 住廿八都古镇内（截图作者也住这里）；2/11–2/12 住江郎山山下民宿。💭 一位点评说江山市区酒店选择多，离江郎山约 30 分钟。</div></section>
+<p><a href="#home">← 回总览</a>　<a href="#b">看 B 线 →</a>　<a href="#c">看 C 线 →</a></p>
+</div></div>
+
+<div data-view="b" data-home="#b" data-prefix="#b-" hidden>
+<header class="hero g-hero"><img src="春节自驾图片/route-heyang.jpg" alt="河阳村马头墙" width="1200" height="800" decoding="async" onerror="this.remove()"><div class="eyebrow">平路古村 · 一天休息日 · 花灯</div><h1>B 线 · 浦江 → 缙云 → 仙居</h1><p class="g-cr">图：河阳村马头墙与水塘。Zhangzhugang · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Jinyun_Heyang_2017.09.09_16-48-58.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></header>
+<div class="wrap"><p class="legend">🏅 必去　🔶 可选（人多或体力消耗大，可以跳过）　⚠️ 来源冲突、可能过时或只有单一弱来源　💭 我的推论或建议　人流／拥堵星级沿用 2026-12-07 的《春节自驾调研》，1 星最松、5 星最挤</p>
+<section id="b-days" style="scroll-margin-top:52px"><h2 class="sec-t">每日安排</h2><div class="days"><article class="day"><h3>2/7（日）初二</h3><ol class="g-steps"><li><span>09:00</span><div>杭州出发</div></li><li><span>上午</span><div>🔶 桐庐古村（卡片在 <a href="#a-tonglu">A 线</a>；约 67 km · OSRM 估 50 分钟）</div></li><li><span>下午</span><div>开往浦江（约 76 km · OSRM 估 70 分钟）入住</div></li><li class="w"><span>注意</span><div>不去桐庐的话，杭州直接开到浦江约 120 km · OSRM 估 93 分钟</div></li></ol></article><article class="day"><h3>2/8（一）初三</h3><ol class="g-steps"><li><span>上午</span><div><a href="#b-songxi">嵩溪古村</a>慢逛；浦江县城到嵩溪的车程没查到</div></li><li><span>中午</span><div>村里或回县城吃饭</div></li><li><span>下午</span><div>🔶 大岭古道看全村，老人可在村里等</div></li><li class="w"><span>注意</span><div>出发前查有没有板凳龙</div></li></ol></article><article class="day"><h3>2/9（二）初四</h3><ol class="g-steps"><li><span>09:00</span><div>退房 → 缙云（约 134 km · OSRM 估 100 分钟，以县城计算）</div></li><li><span>中午</span><div>先吃饭，河阳村里吃饭选择少</div></li><li><span>下午</span><div><a href="#b-heyang">河阳古民居</a> 2–3 小时</div></li><li><span>傍晚</span><div>缙云入住</div></li></ol></article><article class="day"><h3>2/10（三）初五</h3><ol class="g-steps"><li><span>全天</span><div>休息日：睡晚一点，县城附近散步</div></li><li><span>可选</span><div>🔶 <a href="#b-xiandu">仙都</a>（约 9 km · OSRM 估 10 分钟），要换乘接驳车</div></li><li class="w"><span>注意</span><div>仙都春节换乘排队耗体力</div></li></ol></article><article class="day"><h3>2/11（四）初六</h3><ol class="g-steps"><li><span>09:30</span><div>退房 → <a href="#b-pantan">皤滩古镇</a>（约 62 km · OSRM 估 55 分钟）</div></li><li><span>下午</span><div>看花灯、逛古街 → 仙居县城入住（约 26 km · OSRM 估 23 分钟）</div></li></ol></article><article class="day"><h3>2/12（五）初七</h3><ol class="g-steps"><li><span>开园时</span><div>🔶 <a href="#b-sxj">神仙居</a>：南索道上、北索道下，约 3–4 小时（约 20 km · OSRM 估 16 分钟）</div></li><li><span>下午</span><div>回县城休息、整理行李</div></li><li class="w"><span>注意</span><div>订不到预约就别去</div></li></ol></article><article class="day"><h3>2/13（六）初八</h3><ol class="g-steps"><li class="k"><span>07:00</span><div><strong>出发回杭州（约 210 km · OSRM 估 151 分钟）</strong></div></li><li><span>中午前</span><div>到杭州</div></li><li class="w"><span>注意</span><div>假期最后一天＝返程高峰；💭 至少预留 4 小时</div></li></ol></article></div></section>
+<section id="b-map" style="scroll-margin-top:52px"><h2 class="sec-t">路线地图（示意）</h2><div class="r-split g-route"><svg class="g-map" viewBox="0 0 832.0 592.5" role="img" aria-label="路线示意地图：杭州、桐庐古村、浦江·嵩溪（住）、缙云·河阳（住）、皤滩、仙居（住）、杭州"><rect width="832.0" height="592.5" fill="#DCEBEC"/><path d="M769 596L739 602L740 584L758 566L769 581ZM-100 -100L932 -100L-100 -100L932 -100L243 -100L927 -100L839 -99L812 -86L784 -63L705 -27L680 14L661 24L613 15L567 16L503 53L520 47L543 51L578 37L614 80L682 73L746 37L771 37L815 56L877 119L911 126L932 140L932 169L876 218L834 243L880 237L913 213L930 207L932 213L932 332L921 333L905 309L887 301L840 306L819 332L837 336L874 363L877 377L868 387L842 383L873 403L865 424L837 438L826 456L858 525L860 544L834 536L795 560L775 562L761 530L743 535L731 544L696 608L679 617L642 615L664 633L664 645L621 692L-100 692Z" fill="#EFE5D3" stroke="#BFAF96" stroke-width="1.5"/><polyline points="505.8,51.4 412.2,150.3 425.3,250.7 475.7,450.9 589.2,430.3 636.6,403.4 505.8,51.4" class="g-rt"/><g class="g-mk"><circle cx="505.8" cy="51.4" r="15"/><text x="505.8" y="57.4" class="n">1</text><text x="505.8" y="29.4" class="l">杭州</text></g><g class="g-mk e3"><circle cx="412.2" cy="150.3" r="15"/><text x="412.2" y="156.3" class="n">2</text><text x="398.2" y="140.3" class="l">桐庐古村</text></g><g class="g-mk"><circle cx="425.3" cy="250.7" r="15"/><text x="425.3" y="256.7" class="n">3</text><text x="441.3" y="256.7" class="l">浦江·嵩溪（住）</text></g><g class="g-mk e3"><circle cx="475.7" cy="450.9" r="15"/><text x="475.7" y="456.9" class="n">4</text><text x="461.7" y="474.9" class="l">缙云·河阳（住）</text></g><g class="g-mk"><circle cx="589.2" cy="430.3" r="15"/><text x="589.2" y="436.3" class="n">5</text><text x="589.2" y="460.3" class="l">皤滩</text></g><g class="g-mk"><circle cx="636.6" cy="403.4" r="15"/><text x="636.6" y="409.4" class="n">6</text><text x="652.6" y="391.4" class="l">仙居（住）</text></g></svg>
+<ol class="g-legs"><li><span>1 → 2</span><strong>杭州 → 桐庐古村</strong><p>约 67 km · OSRM 估 50 分钟</p></li><li><span>2 → 3</span><strong>桐庐 → 浦江县城</strong><p>约 76 km · OSRM 估 70 分钟</p></li><li><span>3 → 4</span><strong>浦江 → 缙云县城</strong><p>约 134 km · OSRM 估 100 分钟</p></li><li><span>4 → 5</span><strong>缙云 → 皤滩</strong><p>约 62 km · OSRM 估 55 分钟</p></li><li><span>5 → 6</span><strong>皤滩 → 仙居县城</strong><p>约 26 km · OSRM 估 23 分钟</p></li><li><span>6 → 1</span><strong>仙居 → 杭州</strong><p>约 210 km · OSRM 估 151 分钟</p></li></ol></div><p class="r-note">地图是直线示意。距离和分钟数是 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a>（OpenStreetMap 道路资料）在 2026-12-18 的估算，不是高德/百度实测，也不含春节拥堵；OSRM 常偏乐观，💭 春节建议按 1.5 倍预留。河阳以缙云县城、嵩溪以浦江县城计算。</p></section>
+<section class="city" id="b-pujiang"><header class="city-h"><h2>浦江 · 嵩溪</h2><div class="foreign">住 2 晚</div></header><p>截图说杭州开车 1.5 小时到，至今没商业化。第一天顺路去桐庐古村的话，卡片在 <a href="#a-tonglu">A 线 · 桐庐</a>。</p><div class="cards"><article class="card" id="b-songxi"><div class="thumb"><img src="春节自驾图片/place-06.jpg" alt="嵩溪古村" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>嵩溪古村</strong></h4><p class="desc">800 年宋代古村，一明一暗两条溪穿村而过；截图说不收门票、停车免费，半天到一天都可以。</p><p class="meta"><span class="lb">时间与票价</span>门票免费出自截图与<a href="https://you.ctrip.com/sight/pujiang1002/143266715.html" target="_blank" rel="noopener">携程页面</a>，2027 春节没查到官方说明。⚠️ 截图的板凳龙是国家级非遗（<a href="https://www.ihchina.cn/project_details/31528.html" target="_blank" rel="noopener">中国非遗网</a>），但 2027 年嵩溪会不会演出、哪天演出<strong>没查到</strong>。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：有板凳龙表演时村口会集中车辆。</p><p class="fam"><b>老人</b>：截图路线（村口桥亭 → 徐氏宗祠古戏台 → 关帝庙 → 暗溪 → 邵氏宗祠）都是平地；最后的大岭古道可以不上。<b>小孩</b>：找暗溪、看古戏台。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B5%A9%E6%BA%AA%E6%9D%91%2C%20%E6%B5%A6%E6%B1%9F%E5%8E%BF" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://you.ctrip.com/sight/pujiang1002/143266715.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：嵩溪村孝友堂。猫猫的日记本 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Xiaoyou_Hall_in_Songxi_Village_09_2022-10.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住浦江县城，吃饭选择多；嵩溪村里的住宿没查。</div></section><section class="city" id="b-jinyun"><header class="city-h"><h2>缙云 · 河阳与仙都</h2><div class="foreign">住 2 晚，含一天休息日</div></header><p>河阳是截图里“商业气息很淡、生活味十足”的古村；仙都在县城旁边，但春节要换乘。</p><div class="cards"><article class="card" id="b-heyang"><div class="thumb"><img src="春节自驾图片/route-heyang.jpg" alt="河阳古民居" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>河阳古民居</strong></h4><p class="desc">“活着的”千年古村：八士门、150 多米的河阳古街、32 座马头墙倒映在水塘，祠堂里的木雕和砖雕最值得看（截图）。</p><p class="meta"><span class="lb">时间与票价</span>成人 40 元（主要是祠堂参观），只逛街巷可以不买票（截图）。⚠️ 开放时间：<a href="https://www.dahepiao.com/lvyounews1/20240829485111.html" target="_blank" rel="noopener">大河票务</a>写 08:00–17:00，<a href="https://gs.ctrip.com/html5/you/sight/1021/56346.html" target="_blank" rel="noopener">携程</a>写 08:00–17:30；该站还写 1.2 m 以下儿童和 70 岁以上免费、1.2–1.5 m 儿童和 60–69 岁半价，属第三方资料。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：2025 春节有非遗体验活动（<a href="https://thirdpage.thepaper.cn/h5/jrtt/30083482" target="_blank" rel="noopener">澎湃 2025</a>）。</p><p class="fam"><b>老人</b>：预留 2–3 小时慢逛，平路多。<b>小孩</b>：马头墙倒影、石拱桥都好拍。截图说村里吃饭选择少，💭 先吃好再进村。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B2%B3%E9%98%B3%E5%8F%A4%E6%B0%91%E5%B1%85%2C%20%E7%BC%99%E4%BA%91" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/1021/56346.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：河阳村马头墙与水塘。Zhangzhugang · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Jinyun_Heyang_2017.09.09_16-48-58.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="b-xiandu"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>仙都风景区（鼎湖峰）</strong></h4><p class="desc">离缙云县城约 9 km，可以当休息日的半日游；但春节期间自驾车不能直接开进去。</p><p class="meta"><span class="lb">时间与票价</span>2025 年初一到初六，一般旅游车要在游客中心停车、换乘接驳车（<a href="https://www.lsnews.com.cn/news/679590ec49bea57c262ad7f2.html" target="_blank" rel="noopener">缙云发布 2025</a>）；2027 年规则没查到。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★★★：游客中心和卡口最堵。</p><p class="fam"><b>老人与小孩</b>：换乘加排队很耗体力，💭 想休息就不去，在县城附近散步。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=Xiandu%20Scenic%20Area%20Jinyun" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://www.lsnews.com.cn/news/679590ec49bea57c262ad7f2.html" target="_blank" rel="noopener">📰 2025 交通公告</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住缙云县城，去河阳和仙都都方便。</div></section><section class="city" id="b-xianju"><header class="city-h"><h2>仙居 · 皤滩与神仙居</h2><div class="foreign">住 2 晚</div></header><p>截图写仙居“人少景美”，但它说的是 2 月下旬到 3 月上旬；⚠️ 春节期间神仙居是全省最挤的景区之一。</p><div class="cards"><article class="card" id="b-pantan"><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>皤滩古镇（龙形古街）</strong></h4><p class="desc">明清龙形古街，青石板路；仙居针刺无骨花灯的发源地，镇上有花灯展（截图写免费）。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ <a href="https://m.bendibao.com/show757749_5.html" target="_blank" rel="noopener">本地宝</a>写门票 50 元，文章没写日期；截图写免费。花灯展禁止拍照（本地宝）。2027 春节安排没查到。</p><p class="crowd">人流与拥堵：调研没有覆盖，💭 截图说“少有人踩”，但那是早春平日。</p><p class="fam"><b>老人</b>：古街平路好走。<b>小孩</b>：看花灯——针刺灯用针在纸上刺出图案。截图推荐古镇博物馆（10 元）。<br>🗺 Google 地图只能定位到皤滩乡。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%9A%A4%E6%BB%A9" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://tidenews.com.cn/news.html?id=3386409" target="_blank" rel="noopener">📰 花灯报道</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="b-sxj"><div class="thumb"><img src="春节自驾图片/route-shenxianju.jpg" alt="神仙居" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>神仙居</strong></h4><p class="desc">云海和悬空栈道很壮观；省力玩法是南索道上、北索道下，栈道大多平缓，约 3–4 小时（游记）。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 携程票价有 89 元和 99 元两种；票务页列索道上行 65 元、下行 55 元（<a href="https://gs.ctrip.com/html5/you/sight/402/16209.html" target="_blank" rel="noopener">携程</a>，可能过时）。必须预约。</p><p class="crowd"><strong>人流 ★★★★★ · 拥堵 ★★★★★</strong>：2025 年初一就达到最大承载量，没预约的不能进（<a href="https://zj.people.com.cn/n2/2025/0130/c186327-41123940.html" target="_blank" rel="noopener">人民网 2025</a>）；2026 年国庆也关闭售票、诸永高速神仙居出口封闭（<a href="https://i.ifeng.com/c/8wtL8vERFeO" target="_blank" rel="noopener">凤凰网 2026</a>）。</p><p class="fam"><b>老人与小孩</b>：只选索道 + 栈道路线；纯徒步石阶多，攻略不建议老人小孩走。💭 订不到开门时段就别去，改在县城休息。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%9E%E4%BB%99%E5%B1%85%E9%A3%8E%E6%99%AF%E5%8C%BA" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/402/16209.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：神仙居栈道（2014 年 5 月）。rheins · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E4%BB%99%E5%B1%85%E6%99%AF%E5%8C%BA_-_Shenxianju_Scenic_Area_-_2014.05_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住仙居县城，离神仙居约 20 km、离皤滩约 26 km。</div></section>
+<p><a href="#home">← 回总览</a>　<a href="#a">看 A 线 →</a>　<a href="#c">看 C 线 →</a></p>
+</div></div>
+
+<div data-view="c" data-home="#c" data-prefix="#c-" hidden>
+<header class="hero g-hero"><img src="春节自驾图片/route-ziyang.jpg" alt="临海紫阳古街" width="1200" height="800" decoding="async" onerror="this.remove()"><div class="eyebrow">千年府城 · 湖景 · 岩洞古寺 · 只换一次住处</div><h1>C 线 · 天台 → 临海</h1><p class="g-cr">图：临海紫阳古街。Marcus Hsu · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E7%B4%AB%E9%98%B3%E5%8F%A4%E8%A1%97.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></p></header>
+<div class="wrap"><p class="legend">🏅 必去　🔶 可选（人多或体力消耗大，可以跳过）　⚠️ 来源冲突、可能过时或只有单一弱来源　💭 我的推论或建议　人流／拥堵星级沿用 2026-12-07 的《春节自驾调研》，1 星最松、5 星最挤</p>
+<section id="c-days" style="scroll-margin-top:52px"><h2 class="sec-t">每日安排</h2><div class="days"><article class="day"><h3>2/7（日）初二</h3><ol class="g-steps"><li><span>09:00</span><div>杭州出发</div></li><li><span>中午</span><div>到天台（约 182 km · OSRM 估 131 分钟）入住</div></li><li><span>下午</span><div>休息，在县城附近走走</div></li><li class="w"><span>注意</span><div>除了回程，这是 C 线最长的一段</div></li></ol></article><article class="day"><h3>2/8（一）初三</h3><ol class="g-steps"><li><span>09:00</span><div><a href="#c-mingyan">明岩寺</a>（约 25 km · OSRM 估 25 分钟）</div></li><li><span>下午</span><div>回天台休息</div></li><li class="w"><span>注意</span><div>💭 天台还有别的名寺，但不在你的截图里，本页没查证</div></li></ol></article><article class="day"><h3>2/9（二）初四</h3><ol class="g-steps"><li><span>09:30</span><div>退房 → 临海（约 46 km · OSRM 估 36 分钟），入住府城附近</div></li><li><span>下午</span><div><a href="#c-linghu">灵湖</a>慢走（约 6 km · OSRM 估 7 分钟）</div></li></ol></article><article class="day"><h3>2/10（三）初五</h3><ol class="g-steps"><li class="k"><span>07:30</span><div><strong>走路进府城</strong>：<a href="#c-donghu">东湖</a> → <a href="#c-ziyang">紫阳街</a></div></li><li><span>11:00</span><div>人潮变多之前回住处</div></li><li><span>下午</span><div>休息</div></li><li class="w"><span>注意</span><div>2026 年初四府城单日 29.1 万人次</div></li></ol></article><article class="day"><h3>2/11（四）初六</h3><ol class="g-steps"><li><span>上午</span><div>🔶 <a href="#c-xwg">溪望谷</a>沿溪散步（约 5 km · OSRM 估 7 分钟）</div></li><li><span>下午</span><div>休息；不想出门就整天休息</div></li></ol></article><article class="day"><h3>2/12（五）初七</h3><ol class="g-steps"><li><span>清晨</span><div>🔶 <a href="#c-wall">城墙短段</a>、<a href="#c-jinshan">巾山</a>、<a href="#c-fuqiao">浮桥</a>选一两个</div></li><li><span>下午</span><div>整理行李，早点休息</div></li></ol></article><article class="day"><h3>2/13（六）初八</h3><ol class="g-steps"><li class="k"><span>07:00</span><div><strong>临海出发回杭州（约 215 km · OSRM 估 160 分钟）</strong></div></li><li><span>中午前</span><div>到杭州</div></li><li class="w"><span>注意</span><div>返程高峰；💭 至少预留 4 小时</div></li></ol></article></div></section>
+<section id="c-map" style="scroll-margin-top:52px"><h2 class="sec-t">路线地图（示意）</h2><div class="r-split g-route"><svg class="g-map" viewBox="0 0 832.0 592.5" role="img" aria-label="路线示意地图：杭州、天台（住）、明岩寺、天台（住）、临海（住）、杭州"><rect width="832.0" height="592.5" fill="#DCEBEC"/><path d="M769 596L739 602L740 584L758 566L769 581ZM-100 -100L932 -100L-100 -100L932 -100L243 -100L927 -100L839 -99L812 -86L784 -63L705 -27L680 14L661 24L613 15L567 16L503 53L520 47L543 51L578 37L614 80L682 73L746 37L771 37L815 56L877 119L911 126L932 140L932 169L876 218L834 243L880 237L913 213L930 207L932 213L932 332L921 333L905 309L887 301L840 306L819 332L837 336L874 363L877 377L868 387L842 383L873 403L865 424L837 438L826 456L858 525L860 544L834 536L795 560L775 562L761 530L743 535L731 544L696 608L679 617L642 615L664 633L664 645L621 692L-100 692Z" fill="#EFE5D3" stroke="#BFAF96" stroke-width="1.5"/><polyline points="505.8,51.4 706.6,328.6 655.4,335.6 706.6,328.6 734.2,404.2 505.8,51.4" class="g-rt"/><g class="g-mk"><circle cx="505.8" cy="51.4" r="15"/><text x="505.8" y="57.4" class="n">1</text><text x="505.8" y="29.4" class="l">杭州</text></g><g class="g-mk"><circle cx="706.6" cy="328.6" r="15"/><text x="706.6" y="334.6" class="n">2</text><text x="722.6" y="318.6" class="l">天台（住）</text></g><g class="g-mk e3"><circle cx="655.4" cy="335.6" r="15"/><text x="655.4" y="341.6" class="n">3</text><text x="641.4" y="323.6" class="l">明岩寺</text></g><g class="g-mk e3"><circle cx="734.2" cy="404.2" r="15"/><text x="734.2" y="410.2" class="n">4</text><text x="720.2" y="430.2" class="l">临海（住）</text></g></svg>
+<ol class="g-legs"><li><span>1 → 2</span><strong>杭州 → 天台</strong><p>约 182 km · OSRM 估 131 分钟</p></li><li><span>2 ↔ 3</span><strong>天台 ↔ 明岩寺（当天来回）</strong><p>约 25 km · OSRM 估 25 分钟（单程）</p></li><li><span>2 → 4</span><strong>天台 → 临海府城</strong><p>约 46 km · OSRM 估 36 分钟</p></li><li><span>4</span><strong>府城 → 灵湖 / 溪望谷</strong><p>约 6 km · OSRM 估 7 分钟 / 约 5 km · OSRM 估 7 分钟</p></li><li><span>4 → 1</span><strong>临海 → 杭州</strong><p>约 215 km · OSRM 估 160 分钟</p></li></ol></div><p class="r-note">地图是直线示意。距离和分钟数是 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a>（OpenStreetMap 道路资料）在 2026-12-18 的估算，不是高德/百度实测，也不含春节拥堵；OSRM 常偏乐观，💭 春节建议按 1.5 倍预留。河阳以缙云县城、嵩溪以浦江县城计算。</p></section>
+<section class="city" id="c-tiantai"><header class="city-h"><h2>天台 · 明岩寺</h2><div class="foreign">住 2 晚</div></header><p>截图里天台只有明岩寺一个点，所以这两晚当作出发后的缓冲：第一天开长途，第二天只去一个寺。</p><div class="cards"><article class="card" id="c-mingyan"><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>明岩古寺（天台）</strong></h4><p class="desc">藏在岩壁洞穴里的古寺，截图把它当成清静的去处；寺前就是岩壁，和一般平地寺庙很不一样。</p><p class="meta"><span class="lb">时间与票价</span>⚠️ 门票：携程一篇游记的标题写“5 元门票”，没有官方来源；开放时间没查到（<a href="https://gs.ctrip.com/html5/you/sight/tiantaicounty1445965/69342868.html" target="_blank" rel="noopener">携程</a>）。瀑布水量不是全年都有。</p><p class="crowd">人流 ★★（推估） · 拥堵 ★★★（推估）：乡道窄、寺前停车会车容易卡住（见调研）。</p><p class="fam"><b>老人</b>：白天去，先问寺里开不开放；💭 岩洞里有台阶，量力走。<b>小孩</b>：看岩洞里的寺很新奇，祈福时段保持安静。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E5%B2%A9%E5%AF%BA%2C%20%E5%A4%A9%E5%8F%B0" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/tiantaicounty1445965/69342868.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住天台县城，吃饭和停车都方便。</div></section><section class="city" id="c-linhai"><header class="city-h"><h2>临海 · 台州府城</h2><div class="foreign">住 4 晚 · 不去熊出没、不去溪望乐园</div></header><p>临海是千年府城，城墙、老街和湖景都在走路范围内。2026 年春节新增约 1200 个免费车位和 52 辆景区接驳车（<a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网</a>），但人潮仍是全省最多之一，所以只排清晨进城。</p><div class="cards"><article class="card" id="c-donghu"><div class="thumb"><img src="春节自驾图片/place-30.jpg" alt="东湖（台州府城）" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>东湖（台州府城）</strong></h4><p class="desc">北宋钱暄（吴越王钱弘俶之孙）开凿的湖（经济参考网）；平缓园林，是府城里最适合长辈的一站。</p><p class="meta"><span class="lb">时间与票价</span>2026 年春节全面免票开放（<a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网</a>），2027 年会不会延续没查到。⚠️ 携程写 07:00–18:00（17:30 停止入园），不是春节公告（<a href="https://gs.ctrip.com/html5/you/sight/544/62848.html" target="_blank" rel="noopener">携程</a>）。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★★（推估）：2026 年春节有“一苇渡江”表演（<a href="https://www.donews.com/news/detail/4/6433331.html" target="_blank" rel="noopener">DoNews</a>）。</p><p class="fam"><b>老人</b>：湖边平路，最适合慢逛。<b>小孩</b>：碰到表演就看。💭 08:00 前到，人还少。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=Dong%20Lake%20Park%20Linhai" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/544/62848.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：临海东湖。Likaihua · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%B9%96_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="c-ziyang"><div class="thumb"><img src="春节自驾图片/route-ziyang.jpg" alt="紫阳街" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>紫阳街</strong></h4><p class="desc">府城的老街，也是美食街；2026 年春节的人潮主要就集中在这里。</p><p class="meta"><span class="lb">时间与票价</span>步行街；2027 年的演出和商户营业时间都没查到。</p><p class="crowd"><strong>人流 ★★★★★ · 拥堵 ★★★★★</strong>：2026 年初一到初四，府城累计超过百万人次，初四单日 29.1 万人次（<a href="https://www.jjckb.cn/20260222/9a254c3d449f478bb4d44267e08b7266/c.html" target="_blank" rel="noopener">经济参考网</a>）。</p><p class="fam"><b>老人</b>：避开午饭、晚饭时间；网红小吃排长队就别等。<b>小孩</b>：人多时一定牵手。💭 不要导航到店门口，车停住处走路去。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%B4%AB%E9%98%B3%E8%A1%97%2C%20%E4%B8%B4%E6%B5%B7" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://www.jjckb.cn/20260222/9a254c3d449f478bb4d44267e08b7266/c.html" target="_blank" rel="noopener">📰 经济参考网</a></div><p class="credit">照片：临海紫阳古街。Marcus Hsu · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:%E7%B4%AB%E9%98%B3%E5%8F%A4%E8%A1%97.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></p></div></article><article class="card" id="c-linghu"><div class="c-body"><span class="tag must">🏅 必去</span><h4><strong>灵湖（得月园）</strong></h4><p class="desc">临海城东的城市湖泊公园，截图推荐湖景；湖岸平缓，是 C 线最省力的半天。</p><p class="meta"><span class="lb">时间与票价</span>💭 户外湖岸应该不用门票；内部场馆和 2027 春节活动没查到（<a href="https://tz.zjol.com.cn/xw18022/rdjj18023/202602/t20260225_31522017.shtml" target="_blank" rel="noopener">浙江在线 2026</a>）。</p><p class="crowd">人流 ★★（推估） · 拥堵 ★★★（推估）：城区休闲车流，晚上有活动时停车会紧。</p><p class="fam"><b>老人</b>：平地慢走，随时可以坐下休息。<b>小孩</b>：湖边空地能跑；💭 推车友好。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=Linghu%20Lake%20Linhai" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://tz.zjol.com.cn/xw18022/rdjj18023/202602/t20260225_31522017.shtml" target="_blank" rel="noopener">📰 浙江在线</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="c-wall"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>台州府城墙（江南长城）· 兴善门</strong></h4><p class="desc">长三角保存最完整的古城墙（DoNews）；兴善门是城门观景点，附近有龙兴寺千佛塔。</p><p class="meta"><span class="lb">时间与票价</span>2026 年春节实施“一票游三天”：实名购票、刷脸，三天内不限次数进出（<a href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">中国日报网</a>）；2027 年票价没查到。</p><p class="crowd">人流 ★★★★（推估） · 拥堵 ★★★★★（推估）：2026 年春节晚上有城墙光影秀（<a href="https://www.donews.com/news/detail/4/6433331.html" target="_blank" rel="noopener">DoNews</a>），晚上人最多。</p><p class="fam"><b>老人</b>：只走一小段就下来，不要走完整圈（调研建议）。<b>小孩</b>：在城墙上看古城很有意思，台阶处要扶着。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=Jiangnan%20Great%20Wall%20Linhai" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://cn.chinadaily.com.cn/a/202602/27/WS69a14c67a310942cc49a0cc9.html" target="_blank" rel="noopener">📰 中国日报网</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="c-jinshan"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>巾山双塔</strong></h4><p class="desc">古城里的山体公园，登高可以拍双塔和府城；和龙兴寺在同一区。</p><p class="meta"><span class="lb">时间与票价</span>塔能不能上去、开放时间都没查到（<a href="https://gs.ctrip.com/html5/you/sight/544/144702.html" target="_blank" rel="noopener">携程</a>）。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★★（推估）。</p><p class="fam"><b>老人</b>：要爬台阶，父母想爬才去。<b>小孩</b>：爬到上面可以看整座古城。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B7%BE%E5%B1%B1%2C%20%E4%B8%B4%E6%B5%B7" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://gs.ctrip.com/html5/you/sight/544/144702.html" target="_blank" rel="noopener">📖 携程</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="c-fuqiao"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>中津浮桥</strong></h4><p class="desc">灵江上的浮桥，也是拍巾山双塔的机位。</p><p class="meta"><span class="lb">时间与票价</span>浮桥受水位和天气影响，不保证能走；2027 年开放情况没查到。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★★★（推估）：转载的 2026 年春节管制写到观澜路至中津浮桥一段（<a href="https://www.sohu.com/a/987526873_121106832" target="_blank" rel="noopener">搜狐转载</a>）。</p><p class="fam"><b>老人</b>：桥面会晃，白天走。<b>小孩</b>：一定要牵手；晚上湿滑，不要去。<br>🗺 Google 地图定位不到浮桥，导航请用高德搜「中津浮桥」。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E6%B4%A5%E6%B5%AE%E6%A1%A5%2C%20%E4%B8%B4%E6%B5%B7" target="_blank" rel="noopener">🗺 导航</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article><article class="card" id="c-xwg"><div class="c-body"><span class="tag opt">🔶 可选</span><h4><strong>江南·溪望谷（不含溪望乐园）</strong></h4><p class="desc">临海江南街道沿溪的乡村休闲区；照你的要求只沿溪散步，不进溪望乐园。</p><p class="meta"><span class="lb">时间与票价</span>2024 年的停车指南列有多个小停车场（<a href="https://tzapp.taizhou.com.cn/webDetails/news?id=3482804&tenantId=64" target="_blank" rel="noopener">台州新闻 2024，非春节</a>）；2027 年免费停车和商户营业都没查到。</p><p class="crowd">人流 ★★★（推估） · 拥堵 ★★★（推估）：沿溪路窄，不要乱停。</p><p class="fam"><b>老人</b>：沿溪平路散步。<b>小孩</b>：溪边玩，冬天水冷。💭 不想动就把这天改成休息日。<br>🗺 Google 地图定位不到溪望谷，导航请用高德搜「江南溪望谷」。</p><div class="chips"><a class="chip map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BA%AA%E6%9C%9B%E8%B0%B7%2C%20%E4%B8%B4%E6%B5%B7" target="_blank" rel="noopener">🗺 导航</a><a class="chip" href="https://tzapp.taizhou.com.cn/webDetails/news?id=3482804&amp;tenantId=64" target="_blank" rel="noopener">📰 停车指南</a></div><p class="credit">照片：没找到开放授权的实景照，不放图</p></div></article></div><div class="stay">🏠 <b>住哪里</b>：💭 住府城旁边、走路就能进城的地方，四天都不用开车进古城找车位。没有推荐具体酒店。</div></section>
+<p><a href="#home">← 回总览</a>　<a href="#a">看 A 线 →</a>　<a href="#b">看 B 线 →</a></p>
+</div></div>
+<div id="r-tip" role="status"></div></main>
+<script>
+(function(){
+var views=[].slice.call(document.querySelectorAll('[data-view]')),bar=document.getElementById('bar'),cur=null,links=[],secs=[];
+var tabs=document.querySelector('#side .tabs');if(views.length<2&&tabs)tabs.hidden=true;
+function vOf(h){for(var i=1;i<views.length;i++){var v=views[i];if(h===v.dataset.home||h.indexOf(v.dataset.prefix)===0)return v}return views[0]}
+function setView(v){cur=v;views.forEach(function(x){x.hidden=x!==v;var n=x.dataset.view,s=document.querySelector('.sub[data-sub="'+n+'"]'),t=document.querySelector('[data-tab="'+n+'"]');if(s)s.hidden=x!==v;if(t)t.classList.toggle('cur',x===v)});
+ var sub=document.querySelector('.sub[data-sub="'+v.dataset.view+'"]');links=sub?[].slice.call(sub.querySelectorAll('a')):[];secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});}
+function isHome(h){return views.some(function(v){return v.dataset.home===h})}
+function top(){var b=document.documentElement,s=b.style.scrollBehavior;b.style.scrollBehavior='auto';scrollTo(0,0);b.style.scrollBehavior=s}
+function route(){var h=location.hash,v=vOf(h),changed=v!==cur;setView(v);var t=null;if(h&&!isHome(h)){try{t=document.querySelector(h)}catch(e){}}
+ if(t){var d=t.closest('details');if(d)d.open=true;t.scrollIntoView()}else if(changed||isHome(h))top();f()}
+function f(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%';var c=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<140)c=i});if(m>0&&d.scrollTop>=m-2)c=links.length-1;links.forEach(function(a,i){var on=i===c;a.classList.toggle('on',on);if(on&&innerWidth<=860&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-40})}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);addEventListener('hashchange',route);route();
+var tip=document.getElementById('r-tip'),main=document.querySelector('main');
+function show(el,x,y){tip.textContent=el.getAttribute('data-tip');tip.style.display='block';var w=tip.offsetWidth;tip.style.left=Math.max(6,Math.min(innerWidth-w-6,x-w/2))+'px';tip.style.top=Math.max(6,y-38)+'px'}
+function hide(){tip.style.display='none'}
+main.addEventListener('mousemove',function(e){var el=e.target.closest('[data-tip]');el?show(el,e.clientX,e.clientY):hide()});main.addEventListener('mouseleave',hide);
+main.addEventListener('click',function(e){var el=e.target.closest('[data-tip]');el?show(el,e.clientX,e.clientY):hide()});addEventListener('scroll',hide,{passive:true});
+})();
+</script></body></html>
